@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Emberpath</title>
+<meta name="description" content="Piano and money, one fire at a time.">
+<meta name="theme-color" content="#0f0e0d">
+<meta name="color-scheme" content="dark">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Emberpath">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAQAElEQVR4AexdaYwjx3Xu6m6yeQ7vufeYY3etndWuvDosOYHXkuBYXkmQZQQJnANxjPwL8id/4h85DOSAjQQJAgdx7NhJkESIYSAJIiOxESjJxnYkYaV11hpbu9p7VjO7c+ycnBkOyWa3H9kcHs2u7ioul2R116BYrK6u83sfX7161eSIyfgADxwBSwREgf9xBDAIcHJggOHZgsDJwVmARYCTAwsNv8HJwTmARYCTAwsNv8HJ0QYHvFKFk8Mrkm5jnpwcbYDmlSqcHF6RdBvz5ORoAzSvVOHk8Iqk25gnJ0cboHmlCieHVyTdxjw7So42+udV+hgBTo4+Fk6vh8bJ0SQBP9Kbrr19wcnRJP9RhQNSB4RjUccCUiMKRDxUEeDkqAJhvI0GOSAGEuWYY1FGofYKScKAxM2OKh6cHFUgjLctVT8WkYx0l+I+7oaTo0k42aL+eIxjUsWEA1EFwnjLltDxKIrJxpXXY06OJgZkVV1E6Mk4h6UMC0ehjELttaOWrdEPJzksZUg4CmUUaq8SKiczfnE6VE54/MXJ0UQAraw4yjnPpviehX/jrcyE+kvfJ8fJAXHQX8/3Zqp/NUdP5FHTHAih59JeVx6cHE0kLDVcPZ4QPb6n5eRooIMg1DQH5EoIfczbyoOTA2hQD1rN6KjknUmJSV8l5cmIk6NJ7KV9g9TIBeXxqWHvWh6cHAYNqrEiVRwd1avy2+mYdDhozizf8MCLk6NJyHBk33Rdufj0qEeVBydHRf77UbBFc8CdA0HxiRgbygNG28HAydEEZgiDx8+OyB58uhQDRhNiHroIYhaQiIw+OeQ5rDw3YXumW9ocRpWPJKWDAW8tLpwchuircVDCAgIO9V8exyiWam23vWGxcNtEyeZj//D5WEB8OuUh5cHJ0cSajN9B9p8cktOeOa3l5Ggih6PgfSL67LjswKCmJhm+8Ag5SCU0pDjL/XBIfC7jCdw8MUlCaiR8goicyQGtvTgkjyvw7vLAyVEXcMZHxAyjwmcP+ly/unByGLIuxxmCNaVcrvIaVtDLQy7f2XJyVERdiWgfGn06LR0JUyibSicsRZwcdWmN0TtAYedi7xqpt85gipOjLrSJynMbeB9pvWQtFfOhX3DvgT4nR1XQ4wEhKJfRiATpnFyPxqVHBly5uAhlOKrwePttcv+0XpbFoJ/O0vzFUdnmxI5dXN1Gjoikt2cETAarQiyVtFiUzokRltHPDbsNSYDDbVM6EhJ/47BM47AAEMphel9zqJqeiu0zpXyH6PVEQp6JuG1xcRs5xoMI3Nu/fliWaX40Mi4Lyf0nvbSSHg0rAcqVBRj0S2NywF1wums2gnCosuM4GhY/My6DwAjDTLSOAywrUGs4FYKYKsDOxWXfY6iDQgVEfxaWkDAdrs7odEx6Jkmq5x9pIIdWmVs6HhJJa1cqVKKfTkrTIfpqlbp9GFWh7MORtTGko2HkbxDpyyPygYCzqMBAOdZkLpS/2CTL0mAy3MYYfmVcBo62UbEPq7iKHA83yViQEPq1g5Kj8XEiguQGSiEBGXIazUSMhDm2vU750Vm3HOi7ihzgjzIJLuMXP+70ZehTA1U2GHVrF36flElQb1ugkZ/JSEN0jjSo1I/BPeQ4FkJRq0P054fklO2XoR9uMDjKIqqxQxDGBwfIHvAo16u9QGN9eozCHK5V7LeEe8jxWAI7l5fwZ+szkarXvC6YBjoofmkoQb1tgaZgu/ToQAPLIIvBgAWUrbmAUWnz47KPxSXcieuZpPkjbhLp6GCkwSChQMUFX5JzCTkejzXtU1pleHbQYqYpWTgxYM43bTb8PnlsKNraoGMOuD2eH6Q7o3Fss8sFzNB0uftOdfeMk9UJnoxWy+OMVS1ZMmMyko604TCFqX00KYLvVWD2zwwEixOZCgmjTo5rhNCzKfNkn0qY1pDy7CXRXExEaHI8Xr5H+YId8gssKw8zEJTTbyreq4uPp812g+VIwPJozH8qjsItSgIKyLIFJgNhJdPWtvbJhNiqsaAXJoIFEEyMuzbIEcXCbqjdbUxEZDTR4LZ4FvMztJIVY6CdQyMxkzkCmY4BtI7NXsmxem8LME8OKqPv5L75+cEowv1Tplabw5AQ5E+MtrO4gMYCBhuNsBWzTY5hRfjgvrxJcH84Up3vC0PYlUjxV8u0NpiKB2MRpTXfMcfRS+vYQk8KYIHoyWhoO30+A95IC6MS1w5oi7hPOBlFI/gDuYAfyxtodmo8LooUPUIVCE8kJOgXEmwFhskxrgithymO6J+IiGdtdxABnx054MDlYFtuD5yJ4zjgHhZgmBw/P2onRRymn8iIB/FPmcoikmQHTIZS4XDA9rTGqu+fSoj4bq0q9EGeAxB9MELrITwURlP7z/VYl8DkJvAmBdQIKM4+TYTQ1AFqyzQgoQ8nLNCGTvs2MDbcGo4v4M/SamXaSCh+IpUQCvhGM9SPAj3O2n8HY5IcHwijidADGXkkSLpUjQ1GYXNLxT9YzuA0h6pKbws/EIgf9JReemC/Rx4JkT6lI4nioWHqA7nHmFIe7JHjkSg6RGnagf0YVohUApQkZ3YmGQ4FiJqttXk6xhLgLI3VgLiNo6xULPDQVNpR8CBpEeM7N7pujQ+PxFozbXIOBMU0kVVj00b3bjFGjuNhrNvbBrPYgAL2wfGJlOKzm2+UeE2p9TUQUZIDdD7TE1G7MdRa7ocEMwM1wHomTT1gnyyGA2VLAhwYRw/Z/YxoLEwnZmNIcCCHjBRZPMXOF1uosSZD4P5LWbSQ9gvHo85+CFPNTLx+FBsO+sYGsV84AAVjqktyqfjlTLLehWOV9twzjs0+iAIskeOjSWpmAGRDqSaHxOhgVPFZtBOL+GED4ksnkESNyWiGYtsS9yFWNrTUQADcPQky0p9KUOnv8jCjIR98ssup/ZeI0KGRgf2r+ns8GoALJEvKyCAkqELAL8cjFEvSZFu+XaohdaSw2JFWutDIyagYpP9MDyYtvliQjAWDill5JA1yiKIyPtTGdIbTTfrJvoUpi0HZ1+jNXWbIYfPNAxxyYIqmYtZyGEk1WR4DYZ9iOEJkyT86jGvQJj8WUaA7mwKNt4adnnhtLNzDNBvkADBPxcyfdUfURtMRUbReiVKJIGq4M5Sofu4lxS8qPmWMWnkghAaJv/7Eyr8jZYMccAbrSAVTAUlEJlO0sYAkionKOgKZUDK5v6MRA2XLIzxzBPJpQ8ZqCbNsJOFrIKZlif7IZIMcx2meBTSAHUmHRYzaMArE93/4C+wS+NwbmWKoTA5fKu4fTBo55DGYpSEyb7qE0INRHuSDJSrJBjmOUv5QsCShkUyTVdEKRmzf5TWSrpeUY9V0eOZoaxXHnBrhHEsmWHCiM0AOMDgytk/otEpiPBORRIepgQUqSyK4yPy+ujUjx6oeC/9wGnwerS3b58QjZcVjX8a4m/IzsLI4IGjMpLfxgSAdjj5JHMlUZWw/8mjIN9qgYORYBMn1U9bo6Rn76q134ajFdimr1wgRlqvX6EGKAXIMUX7IbOxQE8AHhqLBQF2/+5vdX75UXBmj3raEGho0ddd4KdERvrFq99IMkCNW/zAT4TLc7C+3qRMKlg/kagUCB0dqaSMROXXMSJDHIbJnySjXSfL+O1mSAXLAYQT5jNOxgOz0+Lhla2Bh+FIJ0y05NhCcHDdl2l+GlSbC4QrXzRxciT7IZ4AcYRrNAfvS9lCNnj5uWTH88DEBUawBQbLdrI8B4AUGxqiVf/rRUnDmTL8sDljuF8wFzdfRUx9oVRtGISkUDB2dMNIkseWRb2tFmYZwrdW7k8MAOYrGz8YS4JHed3QSlBV8mSRwAhRG6uyZ0PFpmyrhmWnkI1VfcluLmk3vPbzFADlKxJojTXy6AYgHD40CJ0LHJuV93wZkWgZR8YcfmrS81ZqJ+wUHU8ldYsabKnbzkgFyEOIIawrhNtLAVzlg3psY+ZYxcAgoYnmrNdNHoDx2VGLKt3bQrRwGyLFNhmMkRLRNMIANjA+LAYrHc8A5FpqxW3qMZo1YJnBwbZeMsn0de5QcwSOHaMUSmj5I+AQhQs67m60i1xy0ErAqnyX7kEVDdV+nVTP1PDkZ9w9n6tdkKSTJhCuRMzUEYanAyUGGu32plTwRjoQOBugrSu/3hFoQgofHIHYMuhM78pq+qTo20+sCAgt+jqWCoBL4OmSJyOsoJ2NtqA1DUL7hDCJwgDqaHPM5IrobnfYwZsDmACDvOikPEhvQQDls69IwyuBihFBgdBB3t5bvyOSFPRY2skxoDgB9fg8YAu/YIEtELJfCIWW8neeHax3LqXgtjUsUVQcr6cqOw3RwLXc5nwjTLo+ptbvL2w5oSmRH4MFjh+HT39o+eY6PgByqrdtO1/V3naZDPp4HWpINcsxmNcD0/oEITdAdsbb26Es6aA61BENtrVfPeX9PZ2RVYcEgBVwBzbmc3TrtIBBoQhACB4aRn8JRVqlkEckD1edMLe4JQr7gsA+ZzTpoQctme5LJhuYAaC5u2WGq2TEHapeDcmi0/HbfL/tDuNyeAzneXHewSO57gB1rgBlynN8A7YDlR1F1Zod/MN0R2JBst2fezRdterm+o63a3bep2oNbzJBjQxUu72AZAMQp2fJDioTJT87s5WBPju1dO+G/wY7aABCYIQeM9Y11rOaAu3tFO30uR62/NAsVaQMcwuGqgNWc3S3g7sIJ4lubWH7javUwnyVyXNjUFvHesFzejhz2H/dOCWA3V9TxBP7f1VLR0bXeqaF0oh2WyAGw/9silgH2+tzm404LYym3h6uyuZ3H3VI1/b9XWVIbMBGWyAHD/WFWv4mxPLbx+hwq6qWOCUbLYRmwnsXy5tyaZrsZhzH2XWCMHIDfK3es3UzbuaKK91vrRTs7EZolD6XdnGVh6D2LsUY3i/q3lpjZwdZmxx457uT1cxj9vL6F/eBqtuZqDQ7HhFYoCBgltLy+i6v+jTtqERZF3O1+ze8gObo3xW8tl9byFsvEvQ3rzzSMTFexxgrcJQ/q+hau8NKqNTne3ijBaoir1c/5TJIDiPHX86VSy8Zgc6eA816r2Z2OiKG4um7ZztpmLl+0WDhW8vo/LFjkWzbSb5lMkgNAnMvp/3zXAvSlVQwJSlppaxsq3mco3rMmx8KyReMFTf/LuSKLC4qBEqvkgNGD/d/qcFxc3SkULEgD5YtrmxDfZ7AkB9g6O3sWBu9Xb6tLWJfYfQ6kG9UZJgfA848LpdmtJuND04W5RWsSFDErArRDGIrLq5rV0cmtu+YewVX61dtFVp7bwE2fbXLADuDLt9XLzV8CWd3cAwugdcJ7c3dAZq355Dl77y+2Fp5fyuZbdNUrC6r9MXJrO32YwzY5DED/4pZ67l7TZuTGwkaxxeeh5QvqyppRpb147/YdU8XsTn5+OduYWdT0v5orvr4BvG3MZjLtBnJoAvrmovZ38/VVXy3pl2+uai1PeeTm6DXIVAAAA/dJREFUFtqWUn5hUdtr8o2C1+vq7Sb7NKvqf3ZDfYficZ62h9ONim4gh4HT+Q3981cKS/snczt76rVmyUGx3I15nH8T7tqH7dkrjQVKmnbp1lqh4TmBazvaH1wt3nJ6FrqxkT5Pu4ccAPRyQfjDa4XvrlaXmLVs/t0b97RGh6am7cy+ByVpQ2HxXqP7q1TSQDPt5Oq66tUl9U9vqoRfzqPtvVflXUUOAFHV0Tfuan98vXi38gne2inMXr+XbzAYQXnQblv0orp1YRYaNwK0Bm3WjlHe29Z+90rhOyuacddNsdvIYcjmZk7//WvFb95R1/JwhqrOXlvebDgvXT93nsphuvH6D0pbVd/ayvruO1eX9yrPjszntK/fLv75LfUey84MAzHL2J3kMKYKXrLfvqp+6VbxwpoK9sFN2MJUjt/0QnHjf94skTlMsxd+XLizDA0WCiosJdfnN3KqBs63L14r/tF19YLtY89Qi+ngZnIYgrm0rX/l/dLnLuW/dmnrP99ZvHxrdXUjV9rJrX77u7vXbhllLGO9pG187+3dKzeLxRI4My5eWXlnJfdPC+rnLhfhuGSusmxZVnRNpvvJYYhqq4S+vaL9zhX1N3+Q/b03lr/0/fk3r67MvfbW6r+fy12/rTc7RbR8cffS9aV/fe3GxWuvvbvyJ9+/8/m3137rUv4L19XvrWt7LrQuDJDMcY/J8ZmXTv7qy6cswgPL/MTZU8eePik8NnN+bPIVZfjLK9Lfnn//lVfPf+e/Lr759pU33nrvP167+Pevnv/a/9/9SjbwL5GxS5PTkadOnHr25Kde7Oo4ARMAxyyu7l73mBwvnDnyYk/Dxz5y5NEPTR15ZCIxMYySA2IqlpocfujRqQ89Of3cmaO9HRuA010ymHvrMTnMw+HX/YQAJ0c/SaPPxtJjcnzxb17/wtf/jwdLBACc3rKlx+R460d3z8/yYI0AgONpcvR28rx3ewR6rDnsB8fv0iHQ6dKcHJ1G1EXtcXK4SJidngonR6cRdVF7nBwuEmanp8LJ0WlEXdQeJ4eLhNnpqXBydBpRF7XnCXK4SF5dnQonR1fhZqszTg625NXV0XJydBVutjrj5GBLXl0dLSdHV+FmqzNODrbk1dXRcnJ0FW6GOoOhcnIACDxYI8DJYY0LzwUEODkABB6sEeDksMaF5wICnBwAAg/WCHByWOPCcwEBTg4AgQdrBDg5rHHB53roDieHh4RNO1VODlrEPFSek8NDwqadKicHLWIeKs/J4SFh006Vk4MWMQ+V5+TwkLBpp9o5ctD2zMv3PQKcHH0vot4NkJOjd9j3fc+cHH0vot4NkJOjd9j3fc+cHH0vot4N8CcAAAD//xtl8+cAAAAGSURBVAMAd2NJg18RoOQAAAAASUVORK5CYII=">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#0f0e0d; --panel:#181614; --raise:#211e1a; --line:#332e27; --edge:#4c4437;
+  --text:#ddd5c5; --dim:#9a9182; --gold:#c0a062; --ember:#e0692e; --blood:#9c2f25; --green:#8a9a5b;
+  --serif:Cochin,"Hoefler Text","Palatino Linotype",Palatino,Garamond,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  --nav:58px;
+}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{background:var(--bg);color:var(--text);font:16px/1.5 var(--sans);min-height:100vh;min-height:100dvh;overscroll-behavior-y:none;touch-action:manipulation}
+button,input,select,textarea{font:inherit;color:inherit}
+/* 16px or larger stops iPhone Safari zooming when a field takes focus */
+input,select,textarea{font-size:16px;width:100%;min-height:48px;padding:10px 12px;background:#0b0a09;border:1px solid var(--edge);border-radius:0;-webkit-appearance:none;appearance:none}
+textarea{min-height:150px;line-height:1.45;resize:vertical}
+input[type=file]{padding:12px}
+button{background:none;border:0;border-radius:0;cursor:pointer;touch-action:manipulation;text-align:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.2;text-wrap:balance}
+h1{font-size:30px}h2{font-size:23px;margin-bottom:4px}h3{font-size:19px}
+p{text-wrap:pretty}
+main{max-width:560px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 18px) calc(18px + env(safe-area-inset-right)) calc(var(--nav) + env(safe-area-inset-bottom) + 84px) calc(18px + env(safe-area-inset-left))}
+section{padding:24px 0;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+.dim{color:var(--dim)}.sm{font-size:14px}.gold{color:var(--gold)}.emb{color:var(--ember)}
+.num{font-variant-numeric:tabular-nums}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.stack>*+*{margin-top:12px}
+.grow{flex:1;min-width:0;overflow-wrap:anywhere}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 18px;border:1px solid var(--edge);background:var(--raise);width:100%;text-align:center}
+.btn:active{background:#2c2822}
+.btn.pri{background:#4a2413;border-color:var(--ember);color:#ffe6d3}
+.btn.pri:active{background:#60301a}
+.btn.bad{border-color:var(--blood);color:#e79a8f}
+.btn[disabled]{opacity:.45}
+.btns{display:flex;gap:10px}
+.link{color:var(--gold);min-height:44px;padding:8px 0;display:inline-flex;align-items:center}
+.x{min-width:44px;min-height:44px;display:grid;place-items:center;color:var(--dim);flex:none}
+
+.bar{height:10px;background:#0a0908;border:1px solid var(--edge);padding:1px;position:relative;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(#d2b273,#8f7441);transition:width .7s cubic-bezier(.2,.7,.2,1)}
+.bar.em i{background:linear-gradient(#f08345,#a8431a)}
+.bar.hp{height:14px}.bar.hp i{background:linear-gradient(#b8382c,#6d1c15)}
+.bar.thin{height:6px;padding:0}
+
+/* hero */
+.top{display:flex;justify-content:space-between;align-items:center;min-height:34px}
+.top b{font:400 20px var(--serif);color:var(--gold)}
+.badge{border:1px solid var(--ember);color:#ffb58c;padding:3px 9px;font-size:14px}
+.badge.off{border-color:var(--line);color:var(--dim)}
+.hero{text-align:center;padding:4px 0 26px;position:relative}
+.hero::before{content:"";position:absolute;inset:-60px -18px 40%;pointer-events:none;background:radial-gradient(closest-side at 50% 62%,rgba(224,105,46,.20),transparent);opacity:0;transition:opacity 1s}
+.hero.lit::before{opacity:1}
+.fire{width:190px;height:180px;display:block;margin:0 auto;position:relative}
+.fl{transform-origin:100px 158px;animation:fl 1.7s ease-in-out infinite alternate}
+.fl.b{animation-duration:1.15s;animation-delay:-.5s}.fl.c{animation-duration:.85s;animation-delay:-.3s}
+@keyframes fl{0%{transform:scale(1,1) skewX(0)}40%{transform:scale(.95,1.06) skewX(2.5deg)}100%{transform:scale(1.04,.95) skewX(-2.5deg)}}
+.sp{animation:sp 2.6s linear infinite;opacity:0}
+.sp:nth-of-type(2n){animation-delay:-1.1s;animation-duration:3.3s}.sp:nth-of-type(3n){animation-delay:-2s}
+@keyframes sp{10%{opacity:1}100%{transform:translate(9px,-92px);opacity:0}}
+.streak{font:400 52px/1 var(--serif)}
+.week{display:flex;justify-content:center;gap:8px;margin:16px 0}
+.week div{width:34px;font-size:13px;color:var(--dim)}
+.week i{display:block;height:20px;width:20px;margin:0 auto 5px;border:1px solid var(--edge);transform:rotate(45deg) scale(.72)}
+.week .on i{background:var(--ember);border-color:#ffa26f}
+.week .now{color:var(--text)}.week .now i{border-color:var(--gold)}
+
+/* gate */
+.sw{width:64px;height:36px;border:1px solid var(--edge);background:#0b0a09;position:relative;flex:none}
+.sw::after{content:"";position:absolute;top:4px;left:4px;width:26px;height:26px;background:var(--edge);transition:transform .2s}
+.sw[aria-checked=true]{border-color:var(--ember);background:#3a1c0f}
+.sw[aria-checked=true]::after{transform:translateX(28px);background:var(--ember)}
+.sw[disabled]{opacity:.5}
+
+/* skill tree */
+.tree{display:grid;grid-template-columns:1fr 1fr;gap:0 14px;margin-top:14px;position:relative}
+.br h3{color:var(--gold);margin-bottom:2px}
+.nodes{list-style:none;padding:10px 0 0;position:relative}
+.nodes li{position:relative;padding-left:34px}
+.nodes li::before{content:"";position:absolute;left:10px;top:0;bottom:0;width:1px;background:var(--line)}
+.nodes li:first-child::before{top:22px}.nodes li:last-child::before{bottom:auto;height:22px}
+.nodes li.on::before{background:var(--ember)}
+.nodes li::after{content:"";position:absolute;left:4px;top:16px;width:13px;height:13px;background:var(--bg);border:1px solid var(--edge);transform:rotate(45deg)}
+.nodes li.on::after{background:var(--ember);border-color:#ffa26f}
+.nodes li.cur::after{border-color:var(--gold);background:#3b301a}
+.nodes button{display:block;width:100%;min-height:52px;padding:9px 0;font-size:15px;line-height:1.3}
+.nodes .dim{font-size:13px;display:block}
+.nodes li:not(.on):not(.cur) button{color:var(--dim)}
+
+/* tabs, lists */
+.tabs{display:flex;margin:16px 0 4px;border-bottom:1px solid var(--line)}
+.tabs button{flex:1;min-height:46px;font-size:15px;color:var(--dim);text-align:center;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs [aria-selected=true]{color:var(--text);border-color:var(--ember)}
+.item{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:10px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+.chk{width:26px;height:26px;border:1px solid var(--edge);flex:none;display:grid;place-items:center;background:#0b0a09}
+.on>.chk{background:#4a2413;border-color:var(--ember)}
+.on>.chk::after{content:"";width:12px;height:6px;border:solid #ffd2b5;border-width:0 0 2px 2px;transform:rotate(-45deg) translate(1px,-1px)}
+.xp{color:var(--gold);font-size:14px;flex:none}
+.clock{font:300 68px/1 var(--sans);font-variant-numeric:tabular-nums;text-align:center;letter-spacing:-.02em;margin:18px 0 10px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{flex:1 1 60px;min-height:46px;border:1px solid var(--edge);background:var(--panel);text-align:center;padding:6px 8px}
+.chips [aria-pressed=true]{border-color:var(--ember);background:#3a1c0f}
+.pips{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:8px 0 18px}
+.pips button{min-height:46px;border:1px solid var(--edge);background:var(--panel);font-size:14px;color:var(--dim);text-align:center}
+.pips .on{background:#4a1a14;border-color:#c04a3d;color:#ffd6cf}
+.note{border-left:2px solid var(--gold);padding:2px 0 2px 14px}
+ol.steps{padding-left:22px}ol.steps li{margin:7px 0}ol.steps li::marker{color:var(--gold)}
+.kb{display:block;width:100%;height:auto;touch-action:manipulation}
+.kb g{cursor:pointer}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opts .btn{min-height:58px}
+.opts .ok{border-color:var(--green);background:#2b3119;opacity:1}.opts .no{border-color:var(--blood);background:#3b1511;opacity:1}
+label{display:block}label>span{display:block;font-size:14px;color:var(--dim);margin-bottom:5px}
+table{width:100%;border-collapse:collapse;font-size:15px}td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top}td:last-child{text-align:right;color:var(--gold);white-space:nowrap;padding-left:12px}
+
+/* nav */
+nav{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);z-index:5}
+nav>div{display:flex;max-width:560px;margin:auto}
+nav button{flex:1;height:var(--nav);font-size:12px;color:var(--dim);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
+nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round}
+nav [aria-current=page]{color:#ffa06a}
+#mini{position:fixed;left:0;right:0;bottom:calc(var(--nav) + env(safe-area-inset-bottom));z-index:4;background:#3a1c0f;border-top:1px solid var(--ember);min-height:46px;padding:8px 20px;display:flex;justify-content:space-between;align-items:center;width:100%}
+#mini[hidden]{display:none}
+
+#toast{position:fixed;left:16px;right:16px;bottom:calc(var(--nav) + env(safe-area-inset-bottom) + 58px);margin:auto;max-width:440px;background:#26211b;border:1px solid var(--gold);padding:12px 16px;z-index:20;opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none}
+#toast.show{opacity:1;transform:none}
+#ban{position:fixed;inset:0;z-index:30;display:flex;width:100%;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px;background:rgba(6,5,5,.86);opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+#ban.show{opacity:1;visibility:visible}
+#ban div{width:100%;padding:28px 0;background:linear-gradient(90deg,transparent,rgba(0,0,0,.9) 20% 80%,transparent);border:solid transparent;border-width:1px 0;border-image:linear-gradient(90deg,transparent,var(--gold),transparent) 1}
+#ban b{display:block;font:400 40px/1.15 var(--serif);letter-spacing:.06em;text-transform:uppercase;color:var(--ember)}
+#ban p{max-width:320px;margin:12px auto 0}
+#ban small{margin-top:22px;color:var(--dim);font-size:14px}
+
+dialog{border:0;border-top:1px solid var(--gold);background:var(--panel);color:var(--text);padding:22px 18px calc(22px + env(safe-area-inset-bottom));width:100%;max-width:560px;margin:auto auto 0;max-height:88dvh;overflow:auto}
+dialog::backdrop{background:rgba(0,0,0,.72)}
+@media(max-width:350px){.tabs button{font-size:14px}.clock{font-size:56px}#ban b{font-size:32px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<button id="mini" data-a="goto" data-v="piano:practice" hidden></button>
+<nav aria-label="Main"><div id="nav"></div></nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="ban" data-a="banNext" aria-live="assertive"></button>
+<dialog id="sheet"></dialog>
+
+<script>
+'use strict';
+/* ============ RULES: tune the game here ============ */
+const R = {
+  xpPerMin:1,          // 10 XP per 10 minutes
+  xpPerLevel:500,
+  questSecs:20*60,     // daily bonfire
+  streakForBoost:7, boostDays:7,
+  quizXp:2, quizCap:20,// XP per right answer, max per day before the 2x
+  sideXp:50, featXp:25, bossXp:100, mainXp:200,
+  bigGap:60*60*1000    // timer left alone longer than this: ask before crediting
+};
+const MILES=[500,1000,2500,5000];
+const TIERS=['Ash','Kindling','Ember','Flame','Blaze'];
+
+const BOSSES=[
+ {id:'place',lvl:1,name:'Everything In Its Right Place',by:'Radiohead',tip:'Few chords, easy shapes. The trap is the count: ten beats per phrase, not eight. Tap it on your lap as 6 + 4 before you touch a key. An F shows up in front of the loop later on.',ch:['C','Db','Eb'],sec:['Main riff','Verse','Chorus','Outro']},
+ {id:'yourz',lvl:2,name:'Love Yourz',by:'J. Cole',tip:'One loop, so there is nowhere to hide. Every repeat should sound the same. Soft touch, steady time, no rushing.',ch:['Cm','Eb','Ab','Bb'],loose:1,sec:['Loop, first half','Loop, second half','Hook','Full loop, 2 minutes']},
+ {id:'callout',lvl:3,name:'Call Out My Name',by:'The Weeknd',tip:'Basically two chords swinging back and forth in threes. Lots of black keys, so play closer to the back of the keyboard. Loose wrist or it will sound like typing.',ch:['Ebm','Abm'],sec:['Intro','Verse','Chorus','Outro']},
+ {id:'after',lvl:4,name:'After Hours',by:'The Weeknd',tip:'Three minor chords and a lot of patience. The song builds slowly, so your job is control: start quiet and earn the loud part.',ch:['Cm','Gm','Fm'],sec:['Intro','Verse','Chorus','Bridge']},
+ {id:'fishes',lvl:5,name:'Weird Fishes/Arpeggi',by:'Radiohead',final:1,tip:'Final boss. The chords are simple. Playing them as fast, even, rolling notes for five minutes is not. Start at half speed, one hand, four notes per chord.',ch:['Em','F#m','A','G'],sec:['Opening arpeggio','Verse','Build','Ending']}
+];
+const PIPS=['Right','Left','Both','Tempo'];
+
+const FEATS=[
+ ['scale','C major scale, both hands','One octave, up and down, no stumbles'],
+ ['four','Four chords in a loop for 2 minutes','No pause between the changes'],
+ ['both','First song with both hands','Ugly counts. Both hands counts.'],
+ ['through','Play a song start to finish without stopping','Mistakes are allowed. Stopping is not.'],
+ ['record','Record it','Audio or video. Then listen to it.'],
+ ['memory','Play a song from memory','No sheet, no phone, no tutorial'],
+ ['someone','Play for another human','One person is enough'],
+ ['tempo','A full song at the real tempo','Along with the original track']
+];
+
+const LESSONS=[
+ {id:'sit',t:'Sit like you mean it',b:'Bad posture makes every hard thing harder. Sit on the front half of the seat with your elbows about level with the keys. Curve your fingers as if you are holding a small orange.',s:['Drop your shoulders. They are up by your ears right now.','Rest five fingers on five white keys.','Press each key slowly without letting your wrist sink.']},
+ {id:'findc',t:'Find C, find everything',b:'Black keys come in groups of two and three. C is the white key just left of every group of two. Once you can see that, you can name every key.',k:[60],s:['Play every C on your keyboard, lowest to highest.','Now find every F: just left of each group of three.','Say the names out loud. It feels stupid and it works.']},
+ {id:'fingers',t:'Finger numbers and C position',b:'Thumb is 1, pinky is 5, on both hands. Right thumb on middle C puts your five fingers on C D E F G.',k:[60,62,64,65,67],s:['Right hand: 1 2 3 4 5 4 3 2 1, slow and even.','Left hand: pinky on the C below, then 5 4 3 2 1 2 3 4 5.','Three clean runs in a row each hand.']},
+ {id:'beat',t:'Counting beats',b:'Most songs count in fours. A whole note lasts 4 beats, a half note 2, a quarter note 1, an eighth note half a beat. Rhythm mistakes sound worse than wrong notes.',s:['Tap your foot and count 1 2 3 4 without speeding up.','Play one key on every beat, eight times.','Now on beats 1 and 3 only.','Now twice per beat: 1 and 2 and 3 and 4 and.']},
+ {id:'major',t:'Build any major chord',b:'Pick a root. Count up 4 keys, then 3 more, black keys included. That is a major chord, from any key on the piano.',k:[60,64,67],s:['Build C: C E G.','Build G: G B D. Build F: F A C.','Loop C, F, G, C, four beats each.']},
+ {id:'minor',t:'Build any minor chord',b:'Same idea, flipped: up 3 keys, then 4. Only the middle note moves down by one, and the whole mood drops.',k:[60,63,67],s:['Play C major, then drop E to E♭. Hear it?','Build Am: A C E. Build Em: E G B.','Loop C, Am, Em, G. That loop is Save Your Tears.']},
+ {id:'practice',t:'How to actually practise',b:'Playing a song from the top until you break is not practice. Practice means isolating the part that beats you.',s:['Pick two bars. Not a page. Two bars.','One hand, slow enough to get it right first time.','Three clean runs in a row, then the other hand.','Both hands at half speed.','Only then add the next two bars.']},
+ {id:'cscale',t:'The C major scale and the thumb tuck',b:'Eight notes, five fingers, so the thumb slides under. Right hand fingering going up: 1 2 3, tuck, 1 2 3 4 5.',k:[60,62,64,65,67,69,71,72],s:['Play C D E, then tuck your thumb under to F.','Keep your elbow still while the thumb moves.','Up and down five times, slow.']},
+ {id:'together',t:'Getting both hands to cooperate',b:'Your hands are not independent yet. They get there by meeting on the beat first.',s:['Left hand: hold a single C.','Right hand: play C major chords, one per beat.','Move the left hand to A as the right plays Am.','If it falls apart, slow down. Do not push through.']},
+ {id:'inv',t:'Inversions: stop jumping around',b:'Same three notes, different order. Inversions put the next chord right under your fingers, so your hand barely moves.',k:[64,67,72],s:['C major: C E G, then E G C, then G C E.','Go from C (E G C) to Am (E A C). Only one note moves.','Find a lazy route through C, Am, Em, G.']},
+ {id:'staff',t:'Reading the staff',b:'Treble clef lines from the bottom are E G B D F. The spaces spell F A C E. Bass clef lines are G B D F A, and its spaces are A C E G.',k:[64,67,71,74,77],s:['Say the line notes out loud, then play them.','Do ten note questions in Test.','Repeat daily for a week. It sticks faster than you expect.']},
+ {id:'intervals',t:'Intervals',b:'An interval is the distance between two notes. Count the keys: 3 is a minor third, 4 a major third, 7 a perfect fifth, 12 an octave.',k:[60,67],s:['Play a fifth from C, D, E, F and G.','Play a major third, then a minor third. Learn the difference by ear.','Try the Ear test.']},
+ {id:'pedal',t:'The pedal is not a bandage',b:'The right pedal lets notes ring. Change it with every chord, or everything turns to soup.',s:['Play a chord, then press the pedal.','Play the next chord. As it sounds, lift and press again.','If you hear two chords at once, you were late lifting.']},
+ {id:'prog',t:'The four chords behind half of pop',b:'Number the chords of a key. In C, 1-5-6-4 is C, G, Am, F. Learn the pattern once and move it to any key.',k:[60,64,67],s:['Loop C, G, Am, F, four beats each.','Do it in G: G, D, Em, C.','Hum anything over it. Congratulations, that is songwriting.']},
+ {id:'sevenths',t:'Seventh chords',b:'Stack one more third on top and a plain chord turns rich. This is the R&B sound. C major 7 is C E G B.',k:[60,64,67,71],s:['Play C, then Cmaj7. Feel the difference.','Am7 is A C E G. Dm7 is D F A C.','Loop Dm7, G7, Cmaj7.']}
+];
+
+const TIPS=['Slow is not the easy version. Slow is the version that works.','If you got it wrong three times, you just practised the mistake. Slow down.','Stop after a good run, not a bad one.','Start with the hardest bar while your brain is fresh.','Listen to the song once before you play. You cannot play what you cannot hear.','Twenty focused minutes beats two hours of noodling.','Count out loud. Yes, it is annoying. Do it.'];
+
+const THEORY=[
+ ['How many beats does a quarter note get in 4/4?',['1','2','4','½'],'In 4/4 the bottom 4 means the quarter note is the beat.'],
+ ['How many beats does a dotted half note last in 4/4?',['3','2','4','2½'],'A dot adds half the value: 2 + 1 = 3.'],
+ ['How many eighth notes fit in one 4/4 bar?',['8','4','16','6'],'Two per beat, four beats.'],
+ ['At 120 BPM, how long is one beat?',['Half a second','One second','Two seconds','A quarter second'],'60 seconds ÷ 120 beats = 0.5 seconds.'],
+ ['What does the top number in 4/4 tell you?',['Beats in each bar','Speed of the song','Which hand plays','Number of chords'],'Top: how many beats. Bottom: which note is one beat.'],
+ ['How is 6/8 usually felt?',['Two big pulses','Three big pulses','Six equal accents','Four big pulses'],'Six eighth notes, grouped in two sets of three.'],
+ ['What is syncopation?',['Accents off the main beat','Playing very fast','Two hands in unison','Slowing at the end'],'Syncopation stresses the places you do not expect.'],
+ ['A tie joins two notes of the same pitch. What do you do?',['Play once, hold for both','Play both short','Play the second louder','Slide between them'],'You add the lengths and play it once.'],
+ ['What is the major scale pattern?',['W W H W W W H','W H W W H W W','H W W W H W W','W W W H W W H'],'W = two keys, H = one key. Start on C and it is all white keys.'],
+ ['Which major key has no sharps or flats?',['C major','G major','F major','D major'],'C major is all white keys.'],
+ ['Which note is sharp in G major?',['F♯','C♯','G♯','D♯'],'G major has one sharp: F♯.'],
+ ['Which note is flat in F major?',['B♭','E♭','A♭','D♭'],'F major has one flat: B♭.'],
+ ['What is the relative minor of C major?',['A minor','E minor','D minor','C minor'],'Same white keys, but home is A.'],
+ ['How many semitones are in an octave?',['12','8','7','10'],'Count every key, black and white.'],
+ ['In C major, what are chords 1-5-6-4?',['C G Am F','C F G Am','C Em F G','C Am F G'],'The 6 chord is minor in a major key.'],
+ ['When is a chord inverted?',['The root is not the lowest note','It is played with the left hand','It is minor','It has four notes'],'Same notes, different note on the bottom.'],
+ ['Which notes make C7?',['C E G B♭','C E G B','C E♭ G B♭','C E G A'],'C7 has the flat seventh. C E G B is Cmaj7.'],
+ ['What does staccato mean?',['Short and detached','Smooth and joined','Loud','Gradually slower'],'Smooth and joined is legato.'],
+ ['What does a crescendo do?',['Gets louder','Gets softer','Gets faster','Gets slower'],'Softer is a decrescendo or diminuendo.'],
+ ['What does p mean on a score?',['Soft','Loud','Pedal','Pause'],'Piano means soft. Forte (f) means loud.'],
+ ['Which finger is number 1?',['Thumb','Index','Pinky','Middle'],'Thumbs are 1 on both hands.'],
+ ['Right-hand fingering for one octave of C major, going up?',['1 2 3 1 2 3 4 5','1 2 3 4 5 1 2 3','1 2 1 2 3 4 5 1','1 2 3 4 1 2 3 4'],'The thumb tucks under after finger 3.'],
+ ['When do you change the pedal?',['Just after the new chord sounds','Just before the old chord ends','Once per page','Only on quiet notes'],'Late pedalling keeps chords joined without blurring them.']
+];
+
+const MAIN_STEPS=['Pick one thing you can teach or do well','Set a rate, and say it without apologising','Write the ad (template below)','Post it in 3 places','Offer one free 20-minute trial session','Deliver it, then ask for the paid booking'];
+const AD='[SUBJECT] tutoring for [GRADE / YEAR]\n\nI’m an engineering student and I got [YOUR MARK] for this. I explain it in plain language and we work through real past papers.\n\n• R[RATE] per hour, online or in [AREA]\n• First 20 minutes free, so you can see if it helps\n\nWhatsApp me on [NUMBER] with the topic you’re stuck on.';
+const DM='Hi [NAME], hope you’re well. I’ve started tutoring [SUBJECT] at R[RATE] an hour, and the first 20 minutes are free. Do you know anyone who is struggling with it? Even one name would help.';
+
+const LINES={
+ fire:['Twenty minutes. Nobody clapped. You did it anyway.','The fire is lit. Tomorrow it needs feeding again.','That is how it is done. Boring, daily, effective.','You showed up. That is most of the fight.'],
+ level:['You earned that one minute at a time.','Stronger than last week. Keep moving.','No luck involved. Just hours.'],
+ boss:['It beat you a lot. Then it stopped.','You can play a whole song now. Let that land.','Down it goes. Pick the next one.'],
+ side:['Asked and answered or ignored, you still did the work.','Most people never send the message. You did.','Effort logged. Results lag. Keep going.'],
+ feat:['That one is yours for good.','Real progress. Not a feeling, a fact.'],
+ earn:['Real money, from real work.','Souls gained. Someone paid you for being useful.','It adds up. Do it again.'],
+ lesson:['Learned means you can do it, not that you read it. Go play.','Good. Now put it in your hands.'],
+ good:['Correct.','Yes.','Clean.','That is it.'], bad:['No.','Not it.','Wrong, and now you know.']
+};
+
+/* ============ HELPERS ============ */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const pad=n=>String(n).padStart(2,'0');
+const rand=n=>{const neg=n<0?'-':'';const [i,d]=Math.abs(n).toFixed(2).split('.');return neg+'R'+i.replace(/\B(?=(\d{3})+$)/g,'\u00a0')+(d==='00'?'':'.'+d)};
+const hms=s=>{s=Math.max(0,Math.floor(s));const h=Math.floor(s/3600);return (h?h+':'+pad(Math.floor(s%3600/60)):pad(Math.floor(s/60)))+':'+pad(s%60)};
+const plural=(n,w)=>n+' '+w+(n===1?'':'s');
+function dayKey(ts=Date.now()){const d=new Date(ts-S.set.reset*36e5);return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())}
+function dayEnd(ts){const d=new Date(ts-S.set.reset*36e5);return new Date(d.getFullYear(),d.getMonth(),d.getDate()+1,S.set.reset).getTime()}
+function addDays(key,n){const d=new Date(key+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)}
+
+/* ============ STATE ============
+   Everything earned is an entry in S.events. Totals, levels and streaks are
+   calculated from it, so deleting a wrong entry fixes everything at once. */
+const KEY='emberpath-v1';
+const blank=()=>({app:'emberpath',v:1,events:[],
+  quests:[{id:'ad',name:'Post an ad',target:1,daily:true},{id:'msg',name:'Message 5 people',target:5,daily:true},{id:'job',name:'Apply for 1 job',target:1,daily:true}],
+  prog:{day:'',n:{}},daily:{day:'',done:{}},gate:'',steps:{},
+  pips:{},custom:[],lessons:{},rewards:{},timer:null,set:{reset:0},lastExport:0});
+const TYPES={practice:'piano',quiz:'piano',feat:'piano',boss:'piano',side:'money',main:'money',earn:'souls'};
+
+/* Clean anything read from storage or an imported file, so bad data can't break the app. */
+function normalise(o){
+  if(!o||typeof o!=='object'||o.app!=='emberpath'||!Array.isArray(o.events))throw Error('Not an Emberpath backup');
+  const s=blank(),num=x=>Number.isFinite(+x)?+x:0,str=(x,n=120)=>String(x??'').slice(0,n),
+    obj=x=>x&&typeof x==='object'&&!Array.isArray(x)?x:{},flags=x=>Object.fromEntries(Object.entries(obj(x)).filter(e=>e[1]).map(e=>[str(e[0]),1])),
+    isDay=d=>/^\d{4}-\d\d-\d\d$/.test(d)&&!isNaN(Date.parse(d));
+  s.events=o.events.filter(e=>e&&Object.hasOwn(TYPES,e.t)&&isDay(e.day)).map(e=>({id:str(e.id||uid(),40),t:e.t,ts:num(e.ts),day:e.day,xp:Math.max(0,num(e.xp)),
+    ...(e.t==='practice'&&{secs:Math.max(0,num(e.secs)),mins:Math.max(0,num(e.mins))}),
+    ...(e.t==='quiz'&&{right:num(e.right),total:num(e.total),base:num(e.base),cat:str(e.cat)}),
+    ...(e.t==='earn'&&{amt:Math.max(0,num(e.amt)),note:str(e.note)}),
+    ...(e.ref!==undefined&&{ref:str(e.ref,40)}),...(e.name!==undefined&&{name:str(e.name)})}));
+  if(Array.isArray(o.quests))s.quests=o.quests.filter(q=>q&&q.name).map(q=>({id:str(q.id||uid(),40),name:str(q.name),target:Math.min(20,Math.max(1,Math.round(num(q.target)))),daily:!!q.daily,own:!!q.own}));
+  if(Array.isArray(o.custom))s.custom=o.custom.filter(b=>b&&b.name).map(b=>({id:str(b.id||uid(),40),lvl:0,name:str(b.name),by:str(b.by),sec:(Array.isArray(b.sec)&&b.sec.length?b.sec:['Whole song']).slice(0,12).map(x=>str(x,40))}));
+  s.prog={day:str(obj(o.prog).day),n:Object.fromEntries(Object.entries(obj(obj(o.prog).n)).map(([k,v])=>[k,num(v)]))};
+  s.daily={day:str(obj(o.daily).day),done:flags(obj(o.daily).done)};
+  s.gate=str(o.gate);s.steps=flags(o.steps);s.lessons=flags(o.lessons);s.pips=flags(o.pips);
+  for(const m of MILES){const r=obj(obj(o.rewards)[m]);if(r.name)s.rewards[m]={name:str(r.name),got:!!r.got}}
+  s.set.reset=Math.min(6,Math.max(0,Math.round(num(obj(o.set).reset))));s.lastExport=num(o.lastExport);
+  const t=o.timer;if(t&&num(t.last))s.timer={on:!!t.on,last:num(t.last),acc:num(t.acc),ev:str(t.ev)};
+  return s;
+}
+let S=blank(),saveOk=true;
+function load(){
+  let raw=null;try{raw=localStorage.getItem(KEY)}catch{saveOk=false}
+  if(!raw)return;
+  try{S=normalise(JSON.parse(raw))}catch{try{localStorage.setItem(KEY+'-damaged-'+Date.now(),raw)}catch{}}
+}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));saveOk=true}catch{if(saveOk)toast('This phone refused to save. Export a backup now.');saveOk=false}}
+
+function derive(){
+  const d={piano:0,money:0,souls:0,secs:{},quizToday:0,done:{},today:dayKey()};
+  for(const e of S.events){
+    const k=TYPES[e.t];if(k!=='souls')d[k]+=e.xp;
+    if(e.t==='practice')d.secs[e.day]=(d.secs[e.day]||0)+e.secs;
+    else if(e.t==='earn')d.souls+=e.amt;
+    else if(e.t==='quiz'){if(e.day===d.today)d.quizToday+=e.base}
+    else d.done[e.t+':'+(e.ref||'')]=e;
+  }
+  d.souls=Math.round(d.souls*100)/100;
+  d.total=d.piano+d.money;
+  const lvl=x=>Math.floor(x/R.xpPerLevel)+1;
+  d.lv=lvl(d.total);d.pl=lvl(d.piano);
+  d.isLit=k=>Math.round(d.secs[k]||0)>=R.questSecs;
+  let run=0,prev='',end='',best=0;const runs={};
+  for(const k of Object.keys(d.secs).filter(d.isLit).sort()){
+    run=prev&&addDays(prev,1)===k?run+1:1;prev=k;runs[k]=run;best=Math.max(best,run);
+    if(run%R.streakForBoost===0)end=addDays(k,R.boostDays);
+  }
+  d.lit=d.isLit(d.today);
+  d.streak=runs[d.today]||runs[addDays(d.today,-1)]||0;d.best=best;
+  d.boost=!!end&&d.today<=end;d.boostEnd=end;
+  d.todaySecs=d.secs[d.today]||0;
+  return d;
+}
+let D;
+const mult=()=>D.boost?2:1;
+const log=(t,o)=>{const e={id:uid(),t,ts:Date.now(),day:dayKey(),xp:0,...o};S.events.push(e);return e};
+const drop=id=>{S.events=S.events.filter(e=>e.id!==id)};
+function mutate(fn,draw=true){const b=D;fn();D=derive();save();celebrate(b,D);if(draw)render()}
+function celebrate(b,a){
+  if(a.today===b.today&&a.lit&&!b.lit)banner('Bonfire lit',pick(LINES.fire)+' Streak: '+plural(a.streak,'day')+'.');
+  if(a.boost&&!b.boost)banner('Double XP','Seven days straight. Every XP counts twice until the end of '+niceDay(a.boostEnd)+'.');
+  if(a.pl>b.pl){const n=BOSSES.filter(x=>x.lvl>b.pl&&x.lvl<=a.pl).map(x=>x.name).join(' and ');banner('Piano level '+a.pl,(n?'New boss: '+n+'. ':'')+pick(LINES.level))}
+  if(a.lv>b.lv)banner('Level '+a.lv,pick(LINES.level));
+  for(const m of MILES)if(a.souls>=m&&b.souls<m){const r=S.rewards[m];banner(rand(m)+' reached',r?'Reward unlocked: '+r.name+'. Go get it.':'No reward set for this one. Pick something and buy it.')}
+}
+const niceDay=k=>new Date(k+'T12:00:00').toLocaleDateString('en-ZA',{weekday:'long',day:'numeric',month:'short'});
+
+/* ============ FEEDBACK ============ */
+let tt;function toast(m){const e=$('#toast');e.textContent=m;e.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('show'),3200)}
+const bq=[];let bt;
+function banner(h,p){bq.push([h,p]);if(!$('#ban').classList.contains('show'))nextBan()}
+function nextBan(){clearTimeout(bt);const n=bq.shift(),e=$('#ban');if(!n){e.classList.remove('show');return}
+  e.innerHTML=`<div><b>${esc(n[0])}</b><p>${esc(n[1])}</p></div><small>Tap to continue</small>`;e.classList.add('show');bt=setTimeout(nextBan,6000)}
+function sheet(html){const d=$('#sheet');d.innerHTML=html;if(!d.open)d.showModal();d.scrollTop=0}
+const closeSheet=()=>$('#sheet').open&&$('#sheet').close();
+let askCb;function ask(title,text,yes,cb,bad){askCb=cb;sheet(`<div class="stack"><h2>${esc(title)}</h2><p>${esc(text)}</p><div class="btns"><button class="btn" data-a="close">Cancel</button><button class="btn ${bad?'bad':'pri'}" data-a="askYes">${esc(yes)}</button></div></div>`)}
+
+/* ============ SOUND AND KEYS ============ */
+let AC;
+function play(notes,gap=0){
+  try{
+    AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state!=='running')AC.resume();
+    const t0=AC.currentTime+.04;
+    notes.forEach((n,i)=>{const f=440*2**((n-69)/12),t=t0+i*gap;
+      [[1,.26],[2,.1],[3,.045],[4,.02]].forEach(([h,v])=>{const o=AC.createOscillator(),g=AC.createGain();o.frequency.value=f*h;o.type=h===1?'triangle':'sine';
+        g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v/Math.sqrt(notes.length),t+.008);g.gain.exponentialRampToValueAtTime(.0004,t+1.9/Math.sqrt(h));o.connect(g).connect(AC.destination);o.start(t);o.stop(t+2)})});
+  }catch{}
+}
+const PC=['C','C♯/D♭','D','D♯/E♭','E','F','F♯/G♭','G','G♯/A♭','A','A♯/B♭','B'],L='CDEFGAB',NAT=[0,2,4,5,7,9,11];
+/* Spell a chord tone properly (E♭, not D♯) by moving the letter as well as the pitch. */
+function spell(root,semi,steps){const li=L.indexOf(root[0]),acc=root[1]==='b'?-1:root[1]==='#'?1:0,pc=(NAT[li]+acc+semi+24)%12,l=(li+steps)%7;
+  const a=((pc-NAT[l]+18)%12)-6;return L[l]+(a<0?'♭'.repeat(-a):'♯'.repeat(a))}
+function chord(name){const min=name.endsWith('m'),r=min?name.slice(0,-1):name,iv=min?[0,3,7]:[0,4,7],base=60+(NAT[L.indexOf(r[0])]+(r[1]==='b'?-1:r[1]==='#'?1:0));
+  return{notes:iv.map(i=>base+i),names:iv.map((s,i)=>spell(r,s,i*2)),label:r.replace('b','♭').replace('#','♯')+(min?'m':'')}}
+function kb(on,{names,label='Piano keys',lo=60,oct}={}){
+  const max=Math.max(...on,lo+11);oct=oct||Math.ceil((max-lo+1)/12);
+  const W=oct>1?30:46,H=oct>1?120:130,wh=[],bl=[];let x=0;
+  for(let n=lo;n<lo+oct*12;n++){const p=n%12,isB=[1,3,6,8,10].includes(p),i=on.indexOf(n),h=i>=0,nm=h&&names?names[i]:'';
+    if(isB){const w=W*.6;bl.push(`<g data-a="key" data-v="${n}"><rect x="${x-w/2}" y="0" width="${w}" height="${H*.62}" fill="${h?'#e0692e':'#141210'}" stroke="#0b0a09"/>${nm?`<text x="${x}" y="${H*.62-8}" fill="#1a0d06" font-size="${oct>1?11:14}" font-weight="600" text-anchor="middle">${nm}</text>`:''}</g>`)}
+    else{wh.push(`<g data-a="key" data-v="${n}"><rect x="${x}" y="0" width="${W}" height="${H}" fill="${h?'#e58a4f':'#cfc6b4'}" stroke="#0f0e0d" stroke-width="2"/>${nm?`<text x="${x+W/2}" y="${H-12}" fill="#1a0d06" font-size="${oct>1?13:16}" font-weight="600" text-anchor="middle">${nm}</text>`:''}</g>`);x+=W}}
+  return`<svg class="kb" viewBox="-1 0 ${x+2} ${H+2}" role="img" aria-label="${esc(label)}">${wh.join('')}${bl.join('')}</svg>`}
+function staff(step,clef){ // step 0 = bottom line
+  const y=s=>92-s*8;let o='';for(let i=0;i<5;i++)o+=`<line x1="20" x2="300" y1="${y(i*2)}" y2="${y(i*2)}" stroke="#9a9182"/>`;
+  for(let s=-2;s>=step;s-=2)o+=`<line x1="146" x2="186" y1="${y(s)}" y2="${y(s)}" stroke="#9a9182"/>`;
+  const up=step<4;
+  return`<svg class="kb" viewBox="0 0 320 130" role="img" aria-label="A note on the ${clef} staff">${o}<ellipse cx="166" cy="${y(step)}" rx="11" ry="7.5" fill="#e0692e" transform="rotate(-18 166 ${y(step)})"/><line x1="${up?176:156}" x2="${up?176:156}" y1="${y(step)}" y2="${y(step)+(up?-48:48)}" stroke="#e0692e" stroke-width="2.5"/></svg>`}
+
+/* ============ QUIZ ============ */
+const IV=['','minor 2nd','major 2nd','minor 3rd','major 3rd','perfect 4th','tritone','perfect 5th','minor 6th','major 6th','minor 7th','major 7th','octave'];
+const CATS={mixed:'Everything',notes:'Notes',chords:'Chords',intervals:'Intervals',theory:'Rhythm and theory',ear:'Ear'};
+const mk=(q,ans,wrong,why,o={})=>({q,ans,opts:shuffle([ans,...shuffle([...new Set(wrong)].filter(x=>x!==ans)).slice(0,3)]),why,...o});
+const GEN={
+ notes(){
+  if(Math.random()<.5){const n=60+Math.floor(Math.random()*12);return mk('Which note is lit?',PC[n%12],PC,n%12===0?'C sits just left of the two black keys.':'Find C first, then count up.',{pic:kb([n]),snd:[n]})}
+  const bass=Math.random()<.4,step=Math.floor(Math.random()*(bass?9:11))-(bass?0:2),start=bass?4:2; // bottom line: G2 or E4
+  const i=start+step+7,letter=L[i%7],midi=(bass?36:60)+NAT[i%7]+12*(Math.floor(i/7)-1);
+  return mk(`Name this note (${bass?'bass':'treble'} clef)`,letter,[...L],bass?'Bass lines: G B D F A. Spaces: A C E G.':step<-1?'One ledger line below the treble staff is middle C.':'Treble lines: E G B D F. Spaces: F A C E.',{pic:staff(step,bass?'bass':'treble'),snd:[midi]})},
+ chords(){
+  const names=['C','D','E','F','G','A','B','Bb','Eb'].flatMap(r=>[r,r+'m']),nm=pick(names),c=chord(nm),min=nm.endsWith('m'),lab=n=>chord(n).label;
+  const wrong=[min?nm.slice(0,-1):nm+'m',...shuffle(names.filter(n=>n!==nm)).slice(0,2)].map(lab);while(new Set(wrong).size<3)wrong.push(lab(pick(names.filter(n=>n!==nm))));
+  const why=`${c.label} is ${c.names.join(' ')}: ${min?'3 keys up, then 4':'4 keys up, then 3'}.`;
+  if(Math.random()<.65)return mk('Which chord is this?',c.label,wrong,why,{pic:kb(c.notes,{oct:2}),snd:c.notes});
+  const w=wrong.map(l=>chord(l.replace('♭','b')).names.join(' '));return mk(`Which notes make ${c.label}?`,c.names.join(' '),w,why,{snd:c.notes})},
+ intervals(){const a=60+Math.floor(Math.random()*8),s=1+Math.floor(Math.random()*12);return mk('How far apart are these?',IV[s],IV.slice(1),`${plural(s,'key')} apart is a ${IV[s]}.`.replace('a octave','an octave'),{pic:kb([a,a+s],{oct:2}),snd:[a,a+s],gap:.45})},
+ theory(){const [q,o,w]=pick(THEORY);return mk(q,o[0],o.slice(1),w)},
+ ear(){const r=57+Math.floor(Math.random()*10);
+  if(Math.random()<.5){const m=Math.random()<.5;return mk('Major or minor?',m?'Major':'Minor',['Major','Minor'],m?'Major sounds open and bright.':'Minor sounds darker. The middle note is one key lower.',{ear:1,snd:[r,r+(m?4:3),r+7]})}
+  const set=[2,4,5,7,12],s=pick(set);return mk('Which interval do you hear?',IV[s],set.map(x=>IV[x]),`That was ${s===12?'an':'a'} ${IV[s]}, ${s} keys apart.`,{ear:1,snd:[r,r+s],gap:.55})}
+};
+function nextQ(){const z=ui.quiz;let q,n=0;do{const c=z.cat==='mixed'?pick(['notes','chords','intervals','theory','ear']):z.cat;q=GEN[c]()}while(z.seen.includes(q.q+q.ans)&&++n<12);z.seen.push(q.q+q.ans);z.q=q;z.picked=null;z.i++}
+
+/* ============ TIMER ============
+   Works from timestamps, so locking the phone or closing the app doesn't lose time. */
+function addSecs(ev,s){ev.secs+=s;const m=Math.floor(Math.round(ev.secs*10)/600);if(m>ev.mins){ev.xp+=(m-ev.mins)*R.xpPerMin*mult();ev.mins=m}}
+function credit(upto){const t=S.timer;let from=t.last;
+  while(upto-from>=500){const day=dayKey(from),end=Math.min(upto,dayEnd(from));
+    let ev=S.events.find(e=>e.id===t.ev&&e.day===day);if(!ev){ev=log('practice',{ts:from,day,secs:0,mins:0});t.ev=ev.id}
+    addSecs(ev,(end-from)/1000);t.acc+=(end-from)/1000;from=end}
+  t.last=Math.min(from,upto)}
+const liveSecs=()=>S.timer?S.timer.acc+(S.timer.on?Math.max(0,Date.now()-S.timer.last)/1000:0):0;
+let wl;async function wake(on){try{if(on&&!document.hidden){if(!wl||wl.released)wl=await navigator.wakeLock?.request('screen')}else if(!on){await wl?.release();wl=null}}catch{}}
+function gapCheck(){const t=S.timer;if(!t||!t.on||Date.now()-t.last<R.bigGap)return false;
+  const mins=Math.floor((Date.now()-t.last)/6e4);t.on=false;save();wake(false);render();ui.gap=mins;
+  sheet(`<form data-f="gap" class="stack"><h2>Be honest</h2><p>The timer ran for ${Math.floor(mins/60)}h ${mins%60}m while the app was closed. How many of those minutes were you actually playing?</p><label><span>Minutes of real practice (0 to ${mins})</span><input name="m" inputmode="numeric" pattern="[0-9]*" required></label><button class="btn pri">Log it</button></form>`);return true}
+let lastDay;
+function tick(){
+  if(dayKey()!==lastDay){lastDay=dayKey();if(!S.timer?.on){D=derive();if(!ui.quiz)render()}}
+  if(document.hidden)return;
+  const t=S.timer;
+  if(t?.on){if(ui.gap===undefined&&gapCheck())return;
+    if(Date.now()-t.last>=5000){const x=D.piano,l=D.lit;mutate(()=>credit(Date.now()),false);
+      if((D.piano!==x||D.lit!==l)&&(ui.view==='home'||(ui.view==='piano'&&ui.tab==='practice')))render()}}
+  paintClock()}
+function paintClock(){const t=S.timer,on=t&&t.on,c=$('#clock'),m=$('#mini'),show=!!on&&!(ui.view==='piano'&&ui.tab==='practice');
+  if(c)c.textContent=hms(liveSecs());
+  if(m.hidden===show)m.hidden=!show;if(show)m.innerHTML=`<span>Practising</span><b class="num">${hms(liveSecs())}</b>`}
+
+/* ============ VIEWS ============ */
+let ui={view:'home',tab:'practice',quiz:null,boss:null,lesson:null,draft:{}};
+const barW={};
+const bar=(k,p,c='')=>{p=Math.max(0,Math.min(100,p));return`<div class="bar ${c}" role="progressbar" aria-label="${esc(k)}" aria-valuenow="${Math.round(p)}" aria-valuemin="0" aria-valuemax="100"><i data-k="${esc(k)}" data-w="${p}" style="width:${barW[k]??p}%"></i></div>`};
+const chk=(a,v,on,title,sub,xp)=>`<button class="item ${on?'on':''}" data-a="${a}" data-v="${esc(v)}" role="checkbox" aria-checked="${!!on}"><span class="chk"></span><span class="grow">${esc(title)}${sub?`<br><span class="dim sm">${esc(sub)}</span>`:''}</span>${xp?`<span class="xp">${xp}</span>`:''}</button>`;
+const allBosses=()=>[...BOSSES,...S.custom];
+const bossOpen=b=>b.lvl<=D.pl;
+const slain=b=>D.done['boss:'+b.id];
+function hp(b){if(slain(b))return 0;const n=b.sec.length*4;let h=0;for(let i=0;i<b.sec.length;i++)for(let j=0;j<4;j++)if(S.pips[b.id+'/'+i+'/'+j])h++;return 100-90*h/n}
+const curBoss=()=>{const o=allBosses().filter(b=>bossOpen(b)&&!slain(b));return o.find(b=>hp(b)<100)||o[0]};
+const need=()=>Math.max(0,Math.ceil((R.questSecs-D.todaySecs)/60));
+
+function fire(lit,streak){
+  const k=.72+Math.min(streak,7)*.04;
+  return`<svg class="fire" viewBox="0 0 200 180" aria-hidden="true">
+  <ellipse cx="100" cy="164" rx="74" ry="9" fill="${lit?'#3a1a0c':'#1a1815'}"/>
+  ${lit?`<g transform="translate(${100-100*k} ${158-158*k}) scale(${k})"><path class="fl" d="M100 6C108 44 148 66 146 112C145 142 124 160 100 160S55 142 54 114C53 90 70 78 74 54C84 64 86 72 88 80C98 62 104 38 100 6Z" fill="#a83c14"/><path class="fl b" d="M102 50C108 76 132 88 130 122C129 146 116 160 100 160S70 148 70 126C70 108 80 100 83 86C90 92 92 100 93 106C100 94 104 74 102 50Z" fill="#e0692e"/><path class="fl c" d="M101 92C105 108 117 116 116 134C115 150 109 160 100 160S84 151 84 136C84 126 90 120 92 112C98 114 101 106 101 92Z" fill="#f7c27a"/></g>
+  ${[[76,110],[124,104],[96,80],[112,120]].map(p=>`<circle class="sp" cx="${p[0]}" cy="${p[1]}" r="1.8" fill="#ffb070"/>`).join('')}`
+  :`<circle cx="92" cy="146" r="2.5" fill="#9c4320"/><circle cx="110" cy="150" r="2" fill="#7d3519"/><path d="M100 138C96 122 108 112 101 96C95 82 105 72 101 58" fill="none" stroke="#3a362f" stroke-width="2"/>`}
+  <g stroke="#0b0a09" stroke-width="1.5"><rect x="48" y="149" width="104" height="13" fill="#352a20" transform="rotate(9 100 155)"/><rect x="48" y="149" width="104" height="13" fill="#41332677" transform="rotate(-9 100 155)"/><rect x="48" y="149" width="104" height="13" fill="#413326" transform="rotate(-9 100 155)"/></g></svg>`}
+
+function vHome(){
+  const n=need(),into=D.total%R.xpPerLevel,open=D.lit&&S.gate===D.today;
+  const wk=[...Array(7)].map((_,i)=>addDays(D.today,i-6));
+  const nx=MILES.find(m=>D.souls<m),mainDone=D.done['main:'];
+  const pn=TIERS.map((t,i)=>{const l=i+1,bs=BOSSES.filter(b=>b.lvl===l),all=bs.every(slain);return`<li class="${all?'on':D.pl>=l?'cur':''}"><button data-a="goto" data-v="piano:bosses">${t}<span class="dim">${D.pl>=l?bs.map(b=>b.name).join(', '):'Piano level '+l}</span></button></li>`}).join('');
+  const mn=`<li class="${mainDone?'on':'cur'}"><button data-a="goto" data-v="money">First client<span class="dim">${mainDone?'Done':'Main quest'}</span></button></li>`+MILES.map(m=>`<li class="${D.souls>=m?'on':m===nx?'cur':''}"><button data-a="goto" data-v="money">${rand(m)}<span class="dim">${esc(S.rewards[m]?.name||'No reward set')}</span></button></li>`).join('');
+  return`<div class="top"><b>Emberpath</b><span class="badge ${D.boost?'':'off'}">${D.boost?'2x XP active':`2x XP in ${plural(7-D.streak%7,'day')}`}</span></div>
+  <div class="hero ${D.lit?'lit':''}">${fire(D.lit,D.streak)}
+   <div class="streak num">${D.streak}</div><p class="dim">day streak</p>
+   <div class="week">${wk.map(k=>`<div class="${D.isLit(k)?'on':''} ${k===D.today?'now':''}"><i></i>${new Date(k+'T12:00:00').toLocaleDateString('en-ZA',{weekday:'short'}).slice(0,2)}</div>`).join('')}</div>
+   ${D.lit?`<p>Lit for today. ${Math.floor(D.todaySecs/60)} minutes in.</p>`:`<p>${D.streak?'The fire is fading.':'Cold ash.'} ${plural(n,'minute')} of piano ${D.streak?'keeps it alive':'lights it'}.</p>`}
+   <button class="btn pri" style="margin-top:16px" data-a="goto" data-v="piano:practice">${S.timer?.on?'Back to practice':D.lit?'Practise more':'Practise now'}</button></div>
+  <section class="stack"><div class="row"><h2>Level ${D.lv}</h2><span class="dim num">${into} / ${R.xpPerLevel} XP</span></div>${bar('Level progress',into/R.xpPerLevel*100)}
+   <div class="row sm dim num"><span>Piano ${D.piano} XP</span><span>Money ${D.money} XP</span></div></section>
+  <section><div class="row"><div><h2>Souls</h2><p class="dim sm">${nx?rand(Math.round((nx-D.souls)*100)/100)+' to the next milestone':'Every milestone cleared'}</p></div><button data-a="goto" data-v="money" class="num gold" style="font:400 32px var(--serif)">${rand(D.souls)}</button></div></section>
+  <section class="row"><div class="grow"><h2>Gaming gate</h2><p class="dim sm">${open?'Open. Play, guilt free. It locks again tomorrow.':D.lit?'You did the work. Open it.':`Locked. ${plural(n,'minute')} of piano first.`}</p></div>
+   <button class="sw" role="switch" aria-label="Gaming gate" aria-checked="${open}" data-a="gate" ${D.lit?'':'disabled'}></button></section>
+  <section><h2>Skill trees</h2><div class="tree"><div class="br"><h3>Piano</h3><p class="dim sm">Level ${D.pl}</p><ol class="nodes">${pn}</ol></div><div class="br"><h3>Money</h3><p class="dim sm">${rand(D.souls)}</p><ol class="nodes">${mn}</ol></div></div></section>`}
+
+const PT=[['practice','Practice'],['bosses','Bosses'],['learn','Learn'],['test','Test'],['feats','Feats']];
+function vPiano(){
+  const into=D.piano%R.xpPerLevel;
+  return`<div class="row"><h1>Piano</h1><span class="dim sm num">Level ${D.pl}, ${TIERS[Math.min(D.pl,TIERS.length)-1]}</span></div><div style="margin-top:10px">${bar('Piano level progress',into/5)}</div>
+  <div class="tabs" role="tablist">${PT.map(([k,n])=>`<button role="tab" aria-selected="${ui.tab===k}" data-a="tab" data-v="${k}">${n}</button>`).join('')}</div>`
+  +({practice:vPractice,bosses:vBosses,learn:vLearn,test:vTest,feats:vFeats}[ui.tab])()}
+
+function plan(){const l=LESSONS.find(x=>!S.lessons[x.id]),b=curBoss(),sc=['C major','G major','F major','D major','A minor','B♭ major','E minor'][Math.min(D.pl,7)-1];
+  return[['warm','Warm up: five notes up and down','Each hand alone, slow and even. 3 min'],['scale',`Scale: ${sc}`,'Right hand, left hand, then both. 4 min'],['lesson',l?`Lesson: ${l.t}`:'Revisit your weakest lesson','Read it once, then do it. 3 min'],['boss',b?`Fight: ${b.name}`:'Add a new boss and start it','Two bars. The ones that beat you. 8 min'],['fun','Play something you like','No goals. 2 min']]}
+function vPractice(){
+  const t=S.timer,on=t?.on,p=D.todaySecs/R.questSecs*100,dn=S.daily.day===D.today?S.daily.done:{};
+  return`<section><div class="clock" id="clock" role="timer">${hms(liveSecs())}</div>
+   <p class="dim sm" style="text-align:center;margin-bottom:14px">${on?'XP logs itself, 1 per minute'+(D.boost?', doubled':'')+'.':t?'Paused. Your time is already logged.':'10 minutes = 10 XP'+(D.boost?', doubled right now':'')+'.'}</p>
+   <div class="btns">${on?`<button class="btn" data-a="pause">Pause</button><button class="btn pri" data-a="stop">Finish</button>`:t?`<button class="btn" data-a="stop">Finish</button><button class="btn pri" data-a="start">Resume</button>`:`<button class="btn pri" data-a="start">Start practice</button>`}</div>
+   <div class="row" style="margin:22px 0 8px"><span>Daily bonfire</span><span class="dim num">${Math.floor(D.todaySecs/60)} / 20 min</span></div>${bar('Daily bonfire',p,'em')}
+   <button class="link sm" data-a="manual">Practised without the timer? Log it</button></section>
+  <section><h2>Today’s plan</h2><p class="dim sm">Twenty minutes, in this order.</p>${plan().map(i=>chk('daily',i[0],dn[i[0]],i[1],i[2])).join('')}</section>
+  <section class="stack"><p class="note">${esc(TIPS[Math.floor(Date.parse(D.today)/864e5)%TIPS.length])}</p></section>`}
+
+function vBosses(){
+  if(ui.boss){const b=allBosses().find(x=>x.id===ui.boss);if(b)return vBoss(b)}
+  const li=b=>{const h=hp(b),o=bossOpen(b);return`<button class="item" data-a="boss" data-v="${esc(b.id)}" ${o?'':'disabled style="opacity:.55"'}><span class="grow"><span class="row"><span class="grow">${esc(b.name)}<br><span class="dim sm">${esc(b.by)}${b.final?'. Final boss':''}</span></span><span class="xp">${slain(b)?'Slain':o?Math.round(h)+'%':'Locked'}</span></span>${o?`<span style="display:block;margin-top:8px">${bar('Health of '+b.name,h,'hp')}</span>`:''}</span></button>`};
+  return TIERS.map((t,i)=>{const l=i+1;return`<section><div class="row"><h2>${t}</h2><span class="dim sm">${D.pl>=l?'Unlocked':`Piano level ${l}, ${((l-1)*R.xpPerLevel-D.piano)} XP to go`}</span></div>${BOSSES.filter(b=>b.lvl===l).map(li).join('')}</section>`}).join('')
+   +`<section class="stack"><h2>Your own bosses</h2>${S.custom.map(li).join('')||'<p class="dim">Any song you want to learn. No level needed.</p>'}<button class="btn" data-a="newBoss">Add a song</button></section>`}
+function vBoss(b){const h=hp(b),dead=slain(b),ready=h<=10.01&&!dead;
+  return`<button class="link" data-a="boss" data-v="">‹ All bosses</button>
+  <div class="stack"><div><h1>${esc(b.name)}</h1><p class="dim">${esc(b.by)}${b.final?'. <span class="emb">Final boss</span>':''}</p></div>${bar('Health of '+b.name,h,'hp')}<p class="dim sm num">${dead?'Slain on '+niceDay(dead.day):Math.round(h)+'% health left'}</p></div>
+  ${b.tip?`<section><p class="note">${esc(b.tip)}</p></section>`:''}
+  ${b.ch?`<section><h2>Main chords</h2><p class="dim sm" style="margin-bottom:12px">${b.loose?'These are in the song. Get the exact order from a tutorial.':'Loop them in this order.'} Tap a name to hear it.</p><div class="chips">${b.ch.map(c=>`<button data-a="chord" data-v="${c}" aria-pressed="${(ui.chord&&b.ch.includes(ui.chord)?ui.chord:b.ch[0])===c}">${chord(c).label}</button>`).join('')}</div><div style="margin-top:12px">${(c=>kb(c.notes,{names:c.names,label:c.label+': '+c.names.join(', '),oct:2}))(chord(ui.chord&&b.ch.includes(ui.chord)?ui.chord:b.ch[0]))}</div></section>`:''}
+  <section><h2>Land your hits</h2><p class="dim sm" style="margin-bottom:14px">Tap one only after three clean runs in a row.</p>
+  ${b.sec.map((s,i)=>`<h3>${esc(s)}</h3><div class="pips">${PIPS.map((p,j)=>{const k=b.id+'/'+i+'/'+j,o=S.pips[k];return`<button class="${o?'on':''}" data-a="pip" data-v="${esc(k)}" aria-pressed="${!!o}" aria-label="${esc(s)}, ${p}" ${dead?'disabled':''}>${p}</button>`}).join('')}</div>`).join('')}
+  ${dead?'':`<button class="btn pri" data-a="kill" data-v="${esc(b.id)}" ${ready?'':'disabled'}>Final blow: played it start to finish (+${R.bossXp*mult()} XP)</button><p class="dim sm" style="margin-top:8px">${ready?'One full run. No stopping.':'Unlocks when every hit has landed.'}</p>`}
+  ${b.lvl===0?`<button class="link" data-a="delBoss" data-v="${esc(b.id)}">Remove this song</button>`:''}</section>`}
+
+function vLearn(){
+  if(ui.lesson){const i=LESSONS.findIndex(l=>l.id===ui.lesson),l=LESSONS[i],n=LESSONS[i+1];
+   return`<button class="link" data-a="lesson" data-v="">‹ All lessons</button><h1>${l.t}</h1><p style="margin:12px 0">${l.b}</p>
+   ${l.k?`<div style="margin:18px 0">${kb(l.k,{names:l.id==='minor'?['C','E♭','G']:l.k.map(x=>PC[x%12]),label:'Keys for this lesson'})}<button class="btn" style="margin-top:10px" data-a="hear" data-v="${l.k.join()}:${['major','minor','inv','prog','sevenths'].includes(l.id)?0:.4}">Hear it</button></div>`:''}
+   <section><h2>Do this</h2><ol class="steps">${l.s.map(x=>`<li>${x}</li>`).join('')}</ol></section>
+   <div class="btns"><button class="btn ${S.lessons[l.id]?'':'pri'}" data-a="learned" data-v="${l.id}">${S.lessons[l.id]?'Mark as not learned':'I can do this'}</button>${n?`<button class="btn" data-a="lesson" data-v="${n.id}">Next lesson</button>`:''}</div>`}
+  const d=LESSONS.filter(l=>S.lessons[l.id]).length;
+  return`<section><div class="row"><h2>Lessons</h2><span class="dim sm">${d} of ${LESSONS.length}</span></div><p class="dim sm">One a day is plenty. Go in order.</p>
+  ${LESSONS.map((l,i)=>`<button class="item ${S.lessons[l.id]?'on':''}" data-a="lesson" data-v="${l.id}"><span class="chk"></span><span class="grow">${i+1}. ${l.t}</span></button>`).join('')}</section>`}
+
+function vTest(){const z=ui.quiz,left=Math.max(0,R.quizCap-D.quizToday);
+  if(!z)return`<section class="stack"><h2>Test yourself</h2><p>Ten questions. ${R.quizXp} XP for each right answer${D.boost?', doubled':''}, up to ${R.quizCap} a day. ${left?`You have ${left} left today.`:'Today’s is all claimed, so this is just for the skill.'}</p>${Object.entries(CATS).map(([k,n])=>`<button class="btn ${k==='mixed'?'pri':''}" data-a="quiz" data-v="${k}">${n}</button>`).join('')}<p class="dim sm">Ear needs sound. If it’s quiet, take your iPhone off silent mode.</p></section>`;
+  if(z.end){const p=z.right;return`<section class="stack"><h2>${p} out of 10</h2>${bar('Quiz result',p*10,'em')}<p>${p===10?'Perfect. Pick something harder.':p>=7?'Solid. Fix the ones you missed.':p>=4?'Halfway there. Go again tomorrow.':'Rough. Good, now you know what to study.'}</p><p class="dim">${z.xp} XP earned.</p><button class="btn pri" data-a="quiz" data-v="${z.cat}">Again</button><button class="btn" data-a="quizQuit">Done</button></section>`}
+  const q=z.q,pk=z.picked;
+  return`<section class="stack"><div class="row"><span class="dim num">Question ${z.i} of 10</span><button class="link" data-a="quizQuit">Quit</button></div>${bar('Quiz progress',(z.i-1)*10,'thin')}
+  <h2>${q.q}</h2>${q.pic?`<div style="${''}">${q.pic}</div>`:''}${q.ear?`<button class="btn" data-a="hearQ">${z.heard?'Hear it again':'Play the sound'}</button>`:''}
+  <div class="opts">${q.opts.map((o,i)=>`<button class="btn ${pk!==null?(o===q.ans?'ok':i===pk?'no':''):''}" data-a="ans" data-v="${i}" ${pk!==null?'disabled':''}>${o}</button>`).join('')}</div>
+  ${pk!==null?`<p class="note" role="status"><b>${z.say}</b> ${q.why}</p><div class="btns">${q.snd&&!q.ear?'<button class="btn" data-a="hearQ">Hear it</button>':''}<button class="btn pri" data-a="nextQ">${z.i<10?'Next':'See result'}</button></div>`:''}</section>`}
+
+function vFeats(){const n=FEATS.filter(f=>D.done['feat:'+f[0]]).length;
+  return`<section><div class="row"><h2>Feats</h2><span class="dim sm">${n} of ${FEATS.length}</span></div>${FEATS.map(f=>chk('feat',f[0],D.done['feat:'+f[0]],f[1],f[2],'+'+R.featXp*(D.done['feat:'+f[0]]?1:mult())+' XP')).join('')}</section>`}
+
+function vMoney(){
+  const main=D.done['main:'],pr=S.prog.day===D.today?S.prog.n:{},earn=S.events.filter(e=>e.t==='earn').sort((a,b)=>b.ts-a.ts);
+  const qs=S.quests.map(q=>{const e=[...S.events].reverse().find(e=>e.t==='side'&&e.ref===q.id&&(!q.daily||e.day===D.today)),n=e?q.target:Math.min(pr[q.id]||0,q.target);
+    return`<div style="display:flex;align-items:center;border-bottom:1px solid var(--line)"><button class="item ${e?'on':''}" style="border:0" data-a="side" data-v="${esc(q.id)}" ${e?'aria-pressed="true"':''}><span class="chk"></span><span class="grow">${esc(q.name)}<br><span class="dim sm">${q.target>1?n+' of '+q.target+(e?'':', tap for each one'):q.daily?'Once a day':'One time'}</span></span><span class="xp">+${e?e.xp:R.sideXp*mult()} XP</span></button>${q.own?`<button class="x" data-a="delQuest" data-v="${esc(q.id)}" aria-label="Remove ${esc(q.name)}">✕</button>`:''}</div>`}).join('');
+  return`<div class="row"><h1>Money</h1><span class="num gold" style="font:400 30px var(--serif)">${rand(D.souls)}</span></div><p class="dim sm">R1 earned = 1 Soul. Lifetime total, so buying a reward never lowers it.</p>
+  <section><h2>Log earnings</h2><form data-f="earn" class="stack" style="margin-top:10px"><div class="chips">${[50,100,150,200].map(a=>`<button type="button" data-a="amt" data-v="${a}">R${a}</button>`).join('')}</div>
+   <label><span>Amount in rand</span><input name="amt" data-d="amt" inputmode="decimal" autocomplete="off" required value="${esc(ui.draft.amt||'')}" placeholder="250"></label><label><span>What for (optional)</span><input name="note" data-d="note" maxlength="80" autocomplete="off" value="${esc(ui.draft.note||'')}" placeholder="Maths session"></label><button class="btn pri">Claim souls</button></form>
+   ${earn.slice(0,4).map(e=>`<div class="item"><span class="grow">${esc(e.note||'Earnings')}<br><span class="dim sm">${niceDay(e.day)}</span></span><span class="gold num">${rand(e.amt)}</span><button class="x" data-a="del" data-v="${esc(e.id)}" aria-label="Delete this entry">✕</button></div>`).join('')}</section>
+  <section><h2>Main quest</h2><p>Get your first paying student or gig.</p>${main?`<p class="note" style="margin-top:12px">Done on ${niceDay(main.day)}. Someone paid you for what you know. Now find the second one.</p>`
+   :MAIN_STEPS.map((s,i)=>chk('step',i,S.steps[i],s)).join('')+`<button class="btn pri" style="margin-top:12px" data-a="main">I got paid (+${R.mainXp*mult()} XP)</button>`}
+   <div class="btns" style="margin-top:10px"><button class="btn" data-a="tpl" data-v="ad">Ad template</button><button class="btn" data-a="tpl" data-v="dm">Message template</button></div></section>
+  <section><h2>Side quests</h2><p class="dim sm">You get paid in XP for trying, whatever they reply.</p>${qs}<button class="btn" style="margin-top:14px" data-a="newQuest">Add a side quest</button></section>
+  <section><h2>Milestones and rewards</h2><p class="dim sm">Name the thing now. Buy it when the bar fills.</p>${MILES.map(m=>{const r=S.rewards[m],ok=D.souls>=m;return`<div style="padding:16px 0;border-bottom:1px solid var(--line)"><div class="row" style="margin-bottom:8px"><h3>${rand(m)}</h3><span class="dim sm num">${ok?'Reached':rand(Math.min(D.souls,m))}</span></div>${bar('Milestone '+m,D.souls/m*100)}
+   <div class="row"><button class="link grow" data-a="reward" data-v="${m}">${r?esc(r.name):'Set a reward'}</button>${r?(ok?`<button class="link" data-a="claim" data-v="${m}">${r.got?'Bought ✓':'I bought it'}</button>`:'<span class="dim sm">Locked</span>'):''}</div></div>`}).join('')}</section>`}
+
+const evName=e=>({practice:()=>`${Math.max(e.mins,e.secs>=60?1:0)} min of piano`,quiz:()=>`${CATS[e.cat]||'Quiz'}: ${e.right} of ${e.total}`,feat:()=>FEATS.find(f=>f[0]===e.ref)?.[1]||'Feat',boss:()=>'Slew '+(e.name||'a boss'),side:()=>e.name||'Side quest',main:()=>'First paying client',earn:()=>e.note||'Earnings'}[e.t]());
+function vSettings(){const ev=[...S.events].sort((a,b)=>b.ts-a.ts),n=ui.more||8,home=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+  return`<h1>Settings</h1>
+  <section class="stack"><h2>Backup</h2><p>Your progress lives only on this phone. Export now and then, or lose it with the phone.</p><p class="dim sm">Last backup: ${S.lastExport?new Date(S.lastExport).toLocaleDateString('en-ZA',{day:'numeric',month:'long',year:'numeric'}):'never'}</p>
+   <button class="btn pri" data-a="export">Export JSON backup</button><button class="btn" data-a="import">Import JSON backup</button><input type="file" id="file" accept=".json,application/json,text/plain" hidden></section>
+  <section class="stack"><h2>Install</h2><p class="dim">${home?'Running from your Home Screen.':'In Safari, tap Share, then Add to Home Screen. Do this before you start: the Home Screen app keeps its own separate save.'}</p><p class="dim sm">Offline: ${offline}</p></section>
+  <section class="stack"><h2>Day starts at</h2><p class="dim sm">Practise late? Move this so a 1am session still counts for the night before.</p><label><select data-set="reset">${[0,1,2,3,4,5,6].map(h=>`<option value="${h}" ${h===S.set.reset?'selected':''}>${h?h+' am':'Midnight'}</option>`).join('')}</select></label></section>
+  <section><h2>Rules</h2><table><tr><td>Piano practice</td><td>10 XP per 10 min</td></tr><tr><td>Right quiz answer (max ${R.quizCap} a day)</td><td>${R.quizXp} XP</td></tr><tr><td>Side quest</td><td>${R.sideXp} XP</td></tr><tr><td>Feat</td><td>${R.featXp} XP</td></tr><tr><td>Boss slain</td><td>${R.bossXp} XP</td></tr><tr><td>Main quest</td><td>${R.mainXp} XP</td></tr><tr><td>Seven-day streak</td><td>2x for a week</td></tr><tr><td>One level</td><td>${R.xpPerLevel} XP</td></tr></table><p class="dim sm" style="margin-top:12px">Songs unlock on piano XP only. Posting ads won’t teach you piano.</p></section>
+  <section><h2>History</h2><p class="dim sm">Logged something by mistake? Delete it and everything recalculates. Best streak: ${plural(D.best,'day')}.</p>${ev.slice(0,n).map(e=>`<div class="item"><span class="grow">${esc(evName(e))}<br><span class="dim sm">${niceDay(e.day)}</span></span><span class="xp num">${e.t==='earn'?rand(e.amt):'+'+e.xp+' XP'}</span><button class="x" data-a="del" data-v="${esc(e.id)}" aria-label="Delete this entry">✕</button></div>`).join('')||'<p style="margin-top:12px">Nothing yet. Go practise.</p>'}${ev.length>n?'<button class="link" data-a="more">Show more</button>':''}</section>
+  <section><button class="btn bad" data-a="reset">Erase everything</button></section>`}
+
+const NAV=[['home','Bonfire','<path d="M12 2c1 5 6 7 6 13a6 6 0 0 1-12 0c0-3 2-4 2.500-7 1.500 1 2 2 2.200 3C12 9 12.500 5.500 12 2z"/>'],['piano','Piano','<path d="M3 4h18v16H3zM9 4v16M15 4v16M7.500 4v9h3V4M13.500 4v9h3V4"/>'],['money','Money','<circle cx="12" cy="12" r="9"/><path d="M9.500 17V7h3.500a2.700 2.700 0 0 1 0 5.500H9.500M13 12.500l2.500 4.500"/>'],['settings','Settings','<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>']];
+let offline='checking';
+function render(){
+  $('#app').innerHTML={home:vHome,piano:vPiano,money:vMoney,settings:vSettings}[ui.view]();
+  $('#nav').innerHTML=NAV.map(([k,n,p])=>`<button data-a="goto" data-v="${k}" ${ui.view===k?'aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>${n}</button>`).join('');
+  paintClock();
+  requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('.bar i').forEach(i=>{i.style.width=i.dataset.w+'%';barW[i.dataset.k]=+i.dataset.w})))}
+
+/* ============ ACTIONS ============ */
+const top0=()=>scrollTo(0,0);
+function goto(v){const [a,b]=v.split(':');ui.view=a;if(b)ui.tab=b;ui.boss=ui.lesson=null;if(ui.quiz?.end)ui.quiz=null;render();top0()}
+const A={
+ goto,close:closeSheet,banNext:nextBan,askYes(){const f=askCb;closeSheet();f&&f()},
+ tab(v){ui.tab=v;ui.boss=ui.lesson=null;render()},
+ key(v){play([+v])},chord(v){ui.chord=v;play(chord(v).notes);render()},
+ hear(v){const [n,g]=v.split(':');play(n.split(',').map(Number),+g)},
+ gate(){if(D.lit)mutate(()=>{S.gate=S.gate===D.today?'':D.today})},
+ start(){mutate(()=>{S.timer=S.timer?{...S.timer,on:true,last:Date.now()}:{on:true,last:Date.now(),acc:0,ev:''}});wake(true)},
+ pause(){if(gapCheck())return;mutate(()=>{credit(Date.now());S.timer.on=false});wake(false)},
+ stop(){if(gapCheck())return;const s=Math.floor(liveSecs()/60);mutate(()=>{if(S.timer.on)credit(Date.now());S.timer=null});wake(false);toast(s?`${plural(s,'minute')} logged. ${D.lit?'Bonfire is lit.':plural(need(),'minute')+' to go today.'}`:'Under a minute. That was a warm-up for the warm-up.')},
+ manual(){sheet(`<form data-f="manual" class="stack"><h2>Log practice</h2><label><span>Minutes you played today (1 to 300)</span><input name="m" inputmode="numeric" pattern="[0-9]*" required></label><button class="btn pri">Log it</button><button type="button" class="btn" data-a="close">Cancel</button></form>`)},
+ daily(v){let full;mutate(()=>{if(S.daily.day!==D.today)S.daily={day:D.today,done:{}};const d=S.daily.done;d[v]?delete d[v]:d[v]=1;full=d[v]&&Object.keys(d).length===5});if(full)toast('Whole plan done. That is a proper session.')},
+ boss(v){ui.boss=v||null;render();top0()},
+ pip(v){const k=S.pips[v];mutate(()=>{k?delete S.pips[v]:S.pips[v]=1});const b=allBosses().find(x=>x.id===ui.boss);if(!k&&b)toast(hp(b)<=10.01?'It’s nearly dead. One full run finishes it.':`Hit. ${Math.round(hp(b))}% health left.`)},
+ kill(v){const b=allBosses().find(x=>x.id===v);if(!b||slain(b)||hp(b)>10.01)return;mutate(()=>log('boss',{ref:v,name:b.name,xp:R.bossXp*mult()}));banner(b.final?'Final boss slain':'Boss slain',b.name+'. '+(b.final?'That was the hardest thing on the list. Go play it for someone.':pick(LINES.boss)))},
+ newBoss(){sheet(`<form data-f="boss" class="stack"><h2>Add a song</h2><label><span>Song</span><input name="name" maxlength="60" required></label><label><span>Artist</span><input name="by" maxlength="60"></label><label><span>Sections, separated by commas</span><input name="sec" maxlength="200" value="Intro, Verse, Chorus, Bridge"></label><button class="btn pri">Add song</button><button type="button" class="btn" data-a="close">Cancel</button></form>`)},
+ delBoss(v){ask('Remove this song?','Its hits are deleted too. XP you already earned stays.','Remove',()=>{ui.boss=null;mutate(()=>{S.custom=S.custom.filter(b=>b.id!==v);for(const k in S.pips)if(k.startsWith(v+'/'))delete S.pips[k]})},1)},
+ lesson(v){ui.lesson=v||null;render();top0()},
+ learned(v){const w=S.lessons[v];mutate(()=>{w?delete S.lessons[v]:S.lessons[v]=1});if(!w)toast(pick(LINES.lesson))},
+ quiz(v){ui.quiz={cat:v,i:0,right:0,xp:0,seen:[],ev:''};nextQ();render();top0()},
+ quizQuit(){ui.quiz=null;render()},
+ hearQ(){const z=ui.quiz;play(z.q.snd,z.q.gap||0);if(!z.heard){z.heard=1;render()}},
+ ans(v){const z=ui.quiz;if(z.picked!==null)return;z.picked=+v;const ok=z.q.opts[v]===z.q.ans;z.say=pick(ok?LINES.good:LINES.bad);if(ok)z.right++;
+  mutate(()=>{let e=S.events.find(e=>e.id===z.ev);if(!e||e.day!==D.today){e=log('quiz',{right:0,total:0,base:0,cat:z.cat});z.ev=e.id}
+   e.total++;if(ok){e.right++;const b=Math.max(0,Math.min(R.quizXp,R.quizCap-D.quizToday));e.base+=b;e.xp+=b*mult();z.xp+=b*mult()}})},
+ nextQ(){const z=ui.quiz;if(z.i>=10)z.end=1;else{nextQ();z.heard=0}render()},
+ feat(v){const e=D.done['feat:'+v];mutate(()=>e?drop(e.id):log('feat',{ref:v,xp:R.featXp*mult()}));if(!e)toast(pick(LINES.feat))},
+ step(v){mutate(()=>{S.steps[v]?delete S.steps[v]:S.steps[v]=1})},
+ main(){ask('Did money actually arrive?','Not “they said yes”. Paid. Log the amount above too.','Yes, I got paid',()=>{mutate(()=>log('main',{xp:R.mainXp*mult()}));banner('Quest complete','First paying client. Most people only ever talk about it.')})},
+ tpl(v){sheet(`<div class="stack"><h2>${v==='ad'?'Ad template':'Message template'}</h2><p class="dim sm">Fill in the brackets. Edit it here, then copy.</p><textarea id="tpl" rows="11" aria-label="Template">${esc(v==='ad'?AD:DM)}</textarea><button class="btn pri" data-a="copy">Copy</button><button class="btn" data-a="close">Close</button></div>`)},
+ async copy(){const t=$('#tpl');try{await navigator.clipboard.writeText(t.value)}catch{t.select();document.execCommand('copy')}closeSheet();toast('Copied. Now send it before you talk yourself out of it.')},
+ side(v){const q=S.quests.find(q=>q.id===v),done=[...S.events].reverse().find(e=>e.t==='side'&&e.ref===v&&(!q.daily||e.day===D.today));
+  if(done)return ask('Undo this quest?',`“${q.name}” goes back to not done and you lose its ${done.xp} XP.`,'Undo',()=>mutate(()=>{drop(done.id);delete S.prog.n[v]}));
+  let hit=false,n;mutate(()=>{if(S.prog.day!==D.today)S.prog={day:D.today,n:{}};n=S.prog.n[v]=(S.prog.n[v]||0)+1;if(n>=q.target){hit=true;log('side',{ref:v,name:q.name,xp:R.sideXp*mult()})}});
+  toast(hit?pick(LINES.side):`${n} of ${q.target}. Keep going.`)},
+ newQuest(){sheet(`<form data-f="quest" class="stack"><h2>Add a side quest</h2><label><span>What you’ll do</span><input name="name" maxlength="80" required placeholder="Ask a lecturer about tutor posts"></label><label><span>How often</span><select name="daily"><option value="">One time</option><option value="1">Every day</option></select></label><p class="dim sm">Worth ${R.sideXp} XP. Make it something that takes effort.</p><button class="btn pri">Add quest</button><button type="button" class="btn" data-a="close">Cancel</button></form>`)},
+ delQuest(v){mutate(()=>{S.quests=S.quests.filter(q=>q.id!==v)})},
+ amt(v){ui.draft.amt=v;$('[name=amt]').value=v},
+ reward(v){sheet(`<form data-f="reward" class="stack"><h2>Reward for ${rand(+v)}</h2><input type="hidden" name="m" value="${v}"><label><span>What will you buy yourself?</span><input name="name" maxlength="80" value="${esc(S.rewards[v]?.name||'')}"></label><p class="dim sm">Keep it well under ${rand(+v)}. Spending it all isn’t a reward, it’s a reset.</p><button class="btn pri">Save</button><button type="button" class="btn" data-a="close">Cancel</button></form>`)},
+ claim(v){const r=S.rewards[v];mutate(()=>{r.got=!r.got});if(r.got)toast('Earned, not impulse bought. Enjoy it.')},
+ del(v){const e=S.events.find(e=>e.id===v);if(e)ask('Delete this entry?',`${evName(e)}, ${niceDay(e.day)}. Your totals and streak will recalculate.`,'Delete',()=>mutate(()=>drop(v)),1)},
+ more(){ui.more=(ui.more||8)+25;render()},
+ async export(){
+  const name='emberpath-backup-'+dayKey()+'.json',txt=JSON.stringify(S,null,1),f=new File([txt],name,{type:'application/json'});
+  const done=()=>{S.lastExport=Date.now();save();render();toast('Backup made. Keep it in Files or iCloud.')};
+  if(matchMedia('(pointer:coarse)').matches&&navigator.canShare?.({files:[f]})){try{await navigator.share({files:[f]});return done()}catch(e){if(e.name==='AbortError')return}}
+  const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),3e4);done()},
+ import(){$('#file').click()},
+ reset(){ask('Erase everything?','All XP, souls, streaks and songs on this phone. This can’t be undone. Export first if you’re unsure.','Erase it all',()=>{S=blank();ui.quiz=null;ui.draft={};wake(false);D=derive();save();goto('home')},1)}
+};
+function parseRand(s){s=String(s).replace(/[R\s\u00a0]/gi,'');if(/^\d{1,3}(,\d{3})+(\.\d+)?$/.test(s))s=s.replace(/,/g,'');else s=s.replace(',','.');return/^\d+(\.\d+)?$|^\.\d+$/.test(s)?Math.round(+s*100)/100:NaN}
+const mins=(v,max)=>/^\d+$/.test(v.trim())&&+v<=max?+v:NaN;
+const F={
+ earn(f){const a=parseRand(f.get('amt'));if(!(a>0&&a<=1e7))return toast('Enter an amount like 250 or 99.50.');ui.draft={};mutate(()=>log('earn',{amt:a,note:f.get('note').trim()}));toast(`+${rand(a)}. ${pick(LINES.earn)}`)},
+ manual(f){const m=mins(f.get('m'),300);if(!(m>0))return toast('Whole minutes, from 1 to 300.');closeSheet();mutate(()=>addSecs(log('practice',{secs:0,mins:0}),m*60));toast(plural(m,'minute')+' logged.')},
+ gap(f){const m=mins(f.get('m'),ui.gap);if(isNaN(m))return toast(`Whole minutes, from 0 to ${ui.gap}.`);mutate(()=>{if(m)credit(S.timer.last+m*6e4);S.timer=null});ui.gap=undefined;closeSheet();toast(m?plural(m,'minute')+' logged.':'Nothing logged. Fair enough.')},
+ boss(f){const sec=f.get('sec').split(',').map(s=>s.trim()).filter(Boolean).slice(0,12);closeSheet();mutate(()=>S.custom.push({id:uid(),lvl:0,name:f.get('name').trim()||'Untitled',by:f.get('by').trim(),sec:sec.length?sec:['Whole song']}))},
+ quest(f){const n=f.get('name').trim();if(!n)return;closeSheet();mutate(()=>S.quests.push({id:uid(),name:n,target:1,daily:!!f.get('daily'),own:true}))},
+ reward(f){const n=f.get('name').trim(),m=f.get('m');closeSheet();mutate(()=>{n?S.rewards[m]={name:n,got:S.rewards[m]?.got||false}:delete S.rewards[m]})}
+};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&!b.disabled)A[b.dataset.a]?.(b.dataset.v||'')});
+document.addEventListener('submit',e=>{const f=e.target.closest('[data-f]');if(f){e.preventDefault();document.activeElement?.blur();F[f.dataset.f](new FormData(f))}});
+document.addEventListener('input',e=>{if(e.target.dataset.d)ui.draft[e.target.dataset.d]=e.target.value});
+document.addEventListener('change',async e=>{
+  if(e.target.dataset.set==='reset')return mutate(()=>{if(S.timer?.on)credit(Date.now());S.set.reset=+e.target.value});
+  if(e.target.id!=='file')return;const f=e.target.files[0];e.target.value='';if(!f)return;
+  try{const n=normalise(JSON.parse(await f.text()));n.timer=null;const xp=n.events.reduce((a,b)=>a+b.xp,0);
+    ask('Replace your progress?',`This backup holds ${xp} XP in ${n.events.length} entries. You have ${D.total} XP on this phone, and it will be overwritten.`,'Import it',()=>{S=n;ui.quiz=null;wake(false);D=derive();save();goto('home');toast('Backup restored.')})
+  }catch{toast('That file isn’t an Emberpath backup. Nothing changed.')}});
+$('#sheet').addEventListener('cancel',e=>{if(ui.gap!==undefined)e.preventDefault()});
+$('#sheet').addEventListener('click',e=>{if(e.target===e.currentTarget&&ui.gap===undefined)closeSheet()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){if(S.timer?.on&&ui.gap===undefined&&Date.now()-S.timer.last<R.bigGap)mutate(()=>credit(Date.now()),false)}else{tick();if(S.timer?.on)wake(true)}});
+addEventListener('storage',e=>{if(e.key===KEY&&e.newValue){try{S=normalise(JSON.parse(e.newValue));D=derive();render()}catch{}}});
+
+/* ============ BOOT ============ */
+load();D=derive();lastDay=D.today;
+if(S.timer&&!S.timer.on&&!S.timer.acc&&!S.timer.ev)S.timer=null;
+render();tick();setInterval(tick,1000);
+navigator.storage?.persist?.().catch(()=>{});
+/* Install details, built here so the app stays one file. */
+{const u=location.href.split(/[?#]/)[0],ic=$('link[rel=apple-touch-icon]').href;
+ const m={name:'Emberpath',short_name:'Emberpath',start_url:u,scope:new URL('.',u).href,display:'standalone',background_color:'#0f0e0d',theme_color:'#0f0e0d',icons:[{src:ic,sizes:'180x180',type:'image/png'}]};
+ if(location.protocol.startsWith('http')){const l=document.createElement('link');l.rel='manifest';l.href='data:application/manifest+json,'+encodeURIComponent(JSON.stringify(m));document.head.append(l)}}
+/* Browsers only accept a service worker as its own file, so offline launch needs sw.js next to this page. */
+(async()=>{const set=t=>{offline=t;if(ui.view==='settings')render()};
+ if(!('serviceWorker'in navigator)||!isSecureContext)return set('needs an https address.');
+ try{await navigator.serviceWorker.register('./sw.js');await navigator.serviceWorker.ready;set('ready.')}catch{set('not set up. Upload sw.js next to this page.')}})();
+</script>
+</body>
+</html>
